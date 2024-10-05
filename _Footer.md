@@ -1,1 +1,1 @@
-### [CRC Cards](https://github.com/CMPUT301F24/RaffleEvent/wiki/CRC-%E2%80%90-Cards)
+ 
