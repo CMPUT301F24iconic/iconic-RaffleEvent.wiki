@@ -135,7 +135,6 @@
 | Display a button allowing the organizer to view the locations where entrants joined the event from in OrganizerEventMapActivity | OrganizerEventMapActivity |
 | Display a button allowing the organizer to set and send a notification to all entrants on the waitlist in OrganizerEventNotificationActivity | OrganizerEventNotificationActivity |
 
-
 ## OrganizerEventWaitlistLimitActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
@@ -186,6 +185,13 @@
 | Display a button to prompt the system to draw a sample of attendees from the waitlist in OrganizerEventDrawActivity | OrganizerEventDrawActivity |
 | Display a button to prompt the system to redraw an entrant if a previously selected applicant cancels or rejects the invitation | OrganizerEventDrawActivity |
 
+## OrganizerEventAttendeeCancellationActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a button allowing an organizer to cancel an entrant from the event waitlist | OrganizerController |
+| Update the values in WaitList if an organizer confirms the action | |
+
+
 ## OrganizerEventDrawActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
@@ -197,6 +203,36 @@
 ## OrganizerController
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Store an EventList which is composed of all events the organizer created contained in EventsDB | EventsDB |
+| Get and keeps the most current values in EventList | OrganizerEventActivity |
+| Store a new Event in EventsDB | Event |
+| Store the hashed QR code data for an event in EventsDB | OrganizerEditEventActivity |
+| Tell EventsDB about changes made in OrganizerEditEventActivity (including updating or deleting an event poster) | |
+| Tell the Event class to update its values | OrganizerEventOverviewActivity |
+| Store a Waitlist of all entrants in an event the organizer is viewing | OrganizerEventWaitlistActivity |
+| Store an AcceptedList of entrants for an event | OrganizerEventWaitlistActivity |
+| Store a ChosenList of entrants for an event | OrganizerEventWaitlistLimitActivity |
+| Store a CancelledList of entrants for an event |  OrganizerEventFinalListActivity |
+| Send an Event in EventList to be displayed in OrganizerEventActivity | OrganizerEventCancelledListActivity |
+| Send an Event in EventList to be displayed in OrganizerEventOverviewActivity | OrganizerEventAttendeesActivity |
+| Send a Waitlist from an Event to be displayed in OrganizerEventWaitlistActivity | OrganizerEventMapActivity |
+| Update the waitlist limit in EventsDB when changes are made in OrganizerEventWaitlistLimitActivity | OrganizerManageFacilityActivity |
+| Send an AcceptedList from an Event to be displayed in OrganizerEventFinalListActivity | FacilitiesDB |
+| Send a CancelledList from an Event to be displayed in OrganizerEventCancelledListActivity | Facility |
+| Send a ChosenList from an Event to be displayed in OrganizerEventAttendeesActivity | OrganizerEditFacilityActivity |
+| Send an AcceptedList from an Event to be displayed in OrganizerEventAttendeesActivity | OrganizerEventNotificationActivity |
+| Send a CancelledList from an Event to be displayed in OrganizerEventAttendeesActivity | EntrantsDB |
+| Send a list of entrant locations from an Event to be displayed in OrganizerEventMapActivity | Entrant |
+| Get and keeps the most current values of a Facility | OrganizerManageFacilityActivity |
+| Tell FacilitiesDB to add a new facility | OrganizerEventDrawActivity |
+| Tell FacilitiesDB about changed made in OrganizerEditFacilityActivity | OrganizerEventAttendeeCancellationActivity |
+| Tell the Facility class to update its values | |
+| Tell EntrantsDB about changes made in OrganizerEventNotificationActivity | |
+| Tell the Entrant class to update its values | |
+| Send notification to entrants | |
+| Draw a specified amount of entrants for an Event based on the limit given by OrganizerEventDrawActivity | |
+| Update the Event waitlist when an organizer cancels an Entrant | |
+
 
 ## OrganizerDB
 | **Responsibilities**                                                                                | **Collaborators**       |
