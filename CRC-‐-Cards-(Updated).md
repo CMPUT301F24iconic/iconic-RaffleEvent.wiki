@@ -255,10 +255,6 @@
 | Keep the organizers facility description | |
 | Keep the organizers facility location | |
 
-
-
-
-
 # Admin
 
 ## AdminFacilitiesActivity
@@ -342,6 +338,7 @@
 | Send a list of hashed QR codes to AdminManagementActivity to be displayed | |
 | Tell the EventDB about changes made in AdminManagementActivity | |
 | Tell the FacilityDB about changes made in AdminFacilitiesActivity | |
+| Store the admin information | |
 
 
 ## AdminDB
@@ -349,7 +346,7 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Create a new admin with a name, email, and optional phone number | AdminDBConnector |
 | Save a custom profile photo for the admin | Admin |
-| Update the values of the admin in the Firebase Firestore Database | |
+| Update the values of the admin in the Firebase Firestore Database | AdminController |
 | Delete values for an admin in the Firebase Firestore Database |
 | Save admin's unique device information | |
 
@@ -373,22 +370,33 @@
 
 # Event
 
+## EventsController
+
+
 ## EventsDB
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Create a new event containing a title, location, start/end time, description, QR code, event poster, waitlist, pending invites list, cancelled entrants list, enrolled entrants list, list of entrant locations, and a integer limit on the size of the waitlist (optional) | EventsDBConnector |
+| Update the values of an event in the Firebase Firestore Database | Entrant |
+| Delete an event from the Firebase Firestore Database | Organizer |
+| Get the event values from the Firebase Firestore Database | EventsController |
+
+
 
 ## EventsDBConnector
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Connects to the Firebase Firestore Database | EventsDB|
 
 ## Event
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep the title of the event | Organizer |
-| Keep the location of the event | Entrant |
+| Keep the owner of the event | Organizer |
+| Keep the title of the event | Entrant |
+| Keep the location of the event | |
 | Keep the start time of the event | |
 | Keep the end time of the event | |
-| Keep the maximum number of attendees allowed in the event | |
+| Keep the maximum number of attendees allowed in the waitlist for an event | |
 | Keep the event description | |
 | Keep the QR code for the event | |
 | Keep the event poster for the event| |
