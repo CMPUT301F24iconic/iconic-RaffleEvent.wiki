@@ -51,13 +51,13 @@
 ## Entrant
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep the entrants name | |
+| Keep the entrants name | Event |
 | Keep the entrants email | |
 | Keep the entrants phone number (optional) | |
 | Keep the entrants profile photo | |
 | Keep the entrants unique device information | |
 | Keep the entrants notification preferences | |
-| Keep a list of the events the entrant has joined | Events |
+| Keep a list of the events the entrant has joined | |
 
 
 
@@ -65,6 +65,159 @@
 
 # Organizer
 
+## OrganizerCreateEventActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display an input allowing an organizer to enter an event title | OrganizerConnector |
+| Display an input allowing an organizer to enter an event location | |
+| Display a toggle allowing an organizer to specify if the event is a full day event | |
+| Display a dropdown menu allowing an organizer to set a start time for the event | |
+| Display a dropdown menu allowing an organizer to set an end time for the event | |
+| Display an input allowing an organizer to specify how many attendees can register for an event | |
+| Display an input allowing an organizer to optionally specify how many entrants can join the event waitlist | |
+| Display an input allowing an organizer to provide event details | |
+| Display an upload input allowing an organizer to upload an event poster | |
+| Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
+| Generate a unique promotional QR code that links to the event description and event poster | |
+| Signal OrganizerController to add the event if the action is confirmed | |
+
+## OrganizerEventActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Obtain the event information obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to edit event information in OrganizerEditEventActivity | OrganizerEditEventActivity |
+
+## OrganizerEditEventActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the event information values stored in Event obtained through OrganizerController | OrganizerController |
+| Allow the editing and deletion of the values stored | Event |
+| Validate edits made by the organizer and provide feedback if invalid edits are made | |
+| Update the values in event if an organizer confirms the action | |
+
+## OrganizerCreateFacilityActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display an input allowing the organizer to provide a facility name | OrganizerController |
+| Display an input allowing the organizer to provide a facility description | |
+| Display an input allowing the organizer to provide a facility location | |
+| Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
+| Signal OrganizerController to add the facility if the action is confirmed | |
+
+## OrganizerManageFacilityActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the values for a Facility obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to edit facility information in OrganizerEditFacilityActivity | OrganizerEditFacilityActivity |
+
+## OrganizerEditFacilityActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the facility information values stored in Facility obtained through OrganizerController | OrganizerController |
+| Allow the editing and deletion of the values stored | Facility |
+| Validate edits made by the organizer and provide feedback if invalid edits are made | |
+| Update the values in facility if an organizer confirms the action | |
+
+## OrganizerEventOverviewActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays the event poster and title stored in Event obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to view a list of all entrants in the waiting list in OrganizerEventWaitlistActivity | OrganizerEventWaitlistActivity |
+| Display a button allowing the organizer to view a list of the chosen and accepted attendees for the event in OrganizerEventFinalListActivity | OrganizerEventFinalListActivity |
+| Display a button allowing the organizer to view a list of all canceled entrants in OrganizerEventCancelledListActivity | OrganizerEventCancelledListActivity |
+| Display a button allowing the organizer to view a list of all attendees, including chosen, for the event in OrganizerEventAttendeesActivity | OrganizerEventAttendeesActivity |
+
+## OrganizerEventWaitlistActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays a waitlist containing the entrants name and email obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to edit the number of entrants that can join the waitlist in OrganizerEventWaitlistLimitActivity |
+| Display a button allowing the organizer to view the locations where entrants joined the event from in OrganizerEventMapActivity | OrganizerEventMapActivity |
+| Display a button allowing the organizer to set and send a notification to all entrants on the waitlist in OrganizerEventNotificationActivity | OrganizerEventNotificationActivity |
+
+
+## OrganizerEventWaitlistLimitActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display an input that is pre-deterministically set to the events optional limit if present, or empty if not | OrganizerController |
+| Allow the user to edit the maximum number of entrants that can be in the event waitlist | |
+| Validate edits made by the organizer and provide feedback if invalid edits are made (Ensure limit can not be lower than current waitlist size) | |
+| Update the values in Event if an organizer confirms the action | |
+
+## OrganizerEventFinalListActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays a list containing the chosen and accepted entrants for an event obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to set and send a notification to all selected entrants in OrganizerEventNotificationActivity | OrganizerEventNotificationActivity |
+
+## OrganizerEventCancelledListActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays a list containing the cancelled entrants for an event obtained through OrganizerController | OrganizerController |
+| Display a button allowing the organizer to set and send a notification to all cancelled entrants in OrganizerEventNotificationActivity | OrganizerEventNotificationActivity |
+
+## OrganizerNotificationActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a button allowing the organizer to send notifications prompting chosen entrants to sign up for events | OrganizerController |
+| | OrganizerEventNotificationActivity |
+
+## OrganizerEventNotificationActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays an input allowing the organizer to customize a notification to send to entrants | OrganizerController |
+| Display a dropdown menu allowing the organizer to choose who the notification should be sent to (waitlist, cancelled, chosen) | |
+| Display a button allowing the organizer to send the notification | |
+| Validate edits made by the organizer and provide feedback if invalid edits are made | |
+| Send the notification if the organizer confirms the action | |
+
+## OrganizerEventMapActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a google map containing pins representing the location each entrant in the waitlist joined from | OrganizerController |
+
+## OrganizerEventAttendeesActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a list of confirmed attendees obtained through OrganizerController | OrganizerController |
+| Display a list of invited (chosen) attendees obtained through OrganizerController | |
+| Display a list of declined attendees obtained through OrganizerController | |
+| Display a button for each declined attendee in the list, allowing the organizer to cancel entrants that did not sign up (in OrganizerEventAttendeeCancellationActivity) | OrganizerEventAttendeeCancellationActivity |
+| Display a button to prompt the system to draw a sample of attendees from the waitlist in OrganizerEventDrawActivity | OrganizerEventDrawActivity |
+| Display a button to prompt the system to redraw an entrant if a previously selected applicant cancels or rejects the invitation | OrganizerEventDrawActivity |
+
+## OrganizerEventDrawActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display an integer input allowing the organizer to select how many entrants should be chosen and invited | OrganizerController |
+| Display a button allowing the organizer to confirm the action of drawing entrants | |
+| Validate edits made by the organizer and provide feedback if invalid edits are made | |
+| Update the list in Event and notify chosen entrants if an organizer confirms the action | |
+
+## OrganizerController
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+
+## OrganizerDB
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Save hashed QR codes for events created by the organizer | OrganizerDBConnector |
+| Delete hashed QR code data in the Firebase Firestore Database | | 
+
+## OrganizerDBConnector
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Connects to the Firebase Firestore Database | OrganizerDB |
+| Connects to the Firebase Firestore Database | EventDB |
+
+## Organizer
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Keep the organizers role/permissions | Event |
+| Keep a list of the events an organizer has created | |
+| Keep the organizers facility name | |
+| Keep the organizers facility description | |
+| Keep the organizers facility location | |
 
 
 
@@ -118,6 +271,10 @@
 | Allow for the deletion of the QRCode | AdminController |
 | Update the values in QRCodeList if an admin confirms the action | QRCode |
 
+## AdminEventDetailsActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Displays the values stored in Event for a specific event in EventList (from AdminController) | AdminController |
 
 ## AdminController
 | **Responsibilities**                                                                                | **Collaborators**       |
