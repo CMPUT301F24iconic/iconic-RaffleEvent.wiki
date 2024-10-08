@@ -86,13 +86,13 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Displays a list of events and the values stored in Event obtained from EventList (from AdminController) | AdminController |
-| Displays a list of entrant profiles and the values stored Entrant obtained from EntrantList (from EntrantController) | |
-| Displays a list of event posters and the values stored in EventPoster obtained from EventPosterList (from EventController) | |
-| Displays a list of hashed QR codes and the values stored in QRCode obtained from QRCodeList (from QRController) | | 
-| Displays a button for each item in EventList allowing the admin to delete the event in AdminManagementEventDeleteActivity | AdminManagementEventDeleteActivity |
-| Displays a button for each item in EntrantList allowing the admin to delete the entrant in AdminManagementEntrantDeleteActivity | AdminManagementEntrantDeleteActivity |
-| Displays a button for each item in EventPosterList allowing the admin to delete the image in AdminManagementPosterDeleteActivity | AdminManagementPosterDeleteActivity |
-| Displays a button for each item in QRCodeList allowing the admin to delete the image in AdminManagementQRCodeDeleteActivity | AdminManagementQRCodeDeleteActivity |
+| Displays a list of entrant profiles and the values stored Entrant obtained from EntrantList (from EntrantController) | AdminManagementEventDeleteActivity |
+| Displays a list of event posters and the values stored in EventPoster obtained from EventPosterList (from EventController) | AdminManagementEntrantDeleteActivity |
+| Displays a list of hashed QR codes and the values stored in QRCode obtained from QRCodeList (from QRController) | AdminManagementPosterDeleteActivity | 
+| Displays a button for each item in EventList allowing the admin to delete the event in AdminManagementEventDeleteActivity | AdminManagementQRCodeDeleteActivity |
+| Displays a button for each item in EntrantList allowing the admin to delete the entrant in AdminManagementEntrantDeleteActivity | |
+| Displays a button for each item in EventPosterList allowing the admin to delete the image in AdminManagementPosterDeleteActivity | |
+| Displays a button for each item in QRCodeList allowing the admin to delete the image in AdminManagementQRCodeDeleteActivity | |
 
 ## AdminManagementEventDeleteActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
