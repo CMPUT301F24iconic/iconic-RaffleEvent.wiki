@@ -370,8 +370,32 @@
 
 # Event
 
-## EventsController
-
+## EventController
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Store the event being viewed | EventsDB |
+| Get the most up to date title for the event | Event| 
+| Get the most up to date location for the event | |
+| Get the most up to date owner of the event | |
+| Get the most up to date start time for the event | |
+| Get the most up to date end time for the event | |
+| Get the most up to date QR code for the event | |
+| Get the most up to date event poster for an event | |
+| Get the most up to date event description for an event | |
+| Get the most up to date Waitlist for an event | |
+| Get the most up to date AcceptedList for an event | |
+| Get the most up to date ChosenList for an event | |
+| Get the most up to date CancelledList for an event | |
+| Get the most up to date limit on the number of entrants allowed in a waitlist | |
+| Get the most up to date list of entrant locations for an event | |
+| Store a Waitlist in EventsDB | |
+| Store a ChosenList in EventsDB | |
+| Store an AcceptedList in EventsDB | |
+| Store a CancelledList in EventsDB | |
+| Notify Event of any updated made in EventsDB | |
+| Tell EventsDB to make changes (update) for the values of an event | |
+| Tell EventsDB to delete an event | |
+| Store an EventsList of all events in the application |
 
 ## EventsDB
 | **Responsibilities**                                                                                | **Collaborators**       |
@@ -379,7 +403,7 @@
 | Create a new event containing a title, location, start/end time, description, QR code, event poster, waitlist, pending invites list, cancelled entrants list, enrolled entrants list, list of entrant locations, and a integer limit on the size of the waitlist (optional) | EventsDBConnector |
 | Update the values of an event in the Firebase Firestore Database | Entrant |
 | Delete an event from the Firebase Firestore Database | Organizer |
-| Get the event values from the Firebase Firestore Database | EventsController |
+| Get the event values from the Firebase Firestore Database | EventController |
 
 
 
@@ -410,6 +434,20 @@
 
 
 # Facility
+
+## FacilitiesController
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Store a facility in facilitiesDB | FacilitiesDB |
+| Get the most up to date name for a facility | Admin |
+| Get the most up to date location for a facility | Facility |
+| Get the most up to date description for a facility | AdminFacilityActivity |
+| Get the owner for a Facility | |
+| Tell FacilitiesDB to update the values for a facility| |
+| Notify Facility to update its values | |
+| Tell FacilitiesDB to delete a facility | |
+| Store a FacilityList of all facilities in the application | |
+| Send FacilityList to AdminFacilityActivity | |
 
 ## FacilitiesDB
 | **Responsibilities**                                                                                | **Collaborators**       |
