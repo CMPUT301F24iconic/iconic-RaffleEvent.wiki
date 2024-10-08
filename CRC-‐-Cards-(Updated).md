@@ -392,10 +392,10 @@
 | Store a ChosenList in EventsDB | |
 | Store an AcceptedList in EventsDB | |
 | Store a CancelledList in EventsDB | |
-| Notify Event of any updated made in EventsDB | |
+| Notify Event of any updates made in EventsDB | |
 | Tell EventsDB to make changes (update) for the values of an event | |
 | Tell EventsDB to delete an event | |
-| Store an EventsList of all events in the application |
+| Store an EventsList of all events in the application | |
 
 ## EventsDB
 | **Responsibilities**                                                                                | **Collaborators**       |
