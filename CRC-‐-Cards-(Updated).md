@@ -384,6 +384,19 @@
 ## Event
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Keep the title of the event | Organizer |
+| Keep the location of the event | Entrant |
+| Keep the start time of the event | |
+| Keep the end time of the event | |
+| Keep the maximum number of attendees allowed in the event | |
+| Keep the event description | |
+| Keep the QR code for the event | |
+| Keep the event poster for the event| |
+| Keep a list of entrants waiting to join the event | |
+| Keep a list of entrants with pending invites to the event | |
+| Keep a list of all the cancelled entrants for the event | |
+| Keep a list of the entrants who are enrolled for the event | |
+| Keep a list of the locations the entrants were positioned at when joining the waitlist for the event | |
 
 
 
@@ -393,11 +406,19 @@
 ## FacilitiesDB
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Create a new facility with a name, location, description, and unique owner | OrganizerConnector |
+| Delete a facility in the Firebase Firestore Database | AdminController |
+| Update the values of a facility in the Firebase Firestore Database | |
 
 ## FacilitiesDBConnector
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Connects to the Firebase Firestore Database | FacilitiesDB |
 
 ## Facility
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
+| Keep the owner of the facility | Organizer |
+| Keep the name of the facility | |
+| Keep the description of the facility| |
+| Keep the location of the facility | |
