@@ -37,3 +37,8 @@
 
 ## Notes
 - Updated UI Mockups and Storyboard, as well as CRC cards, can be found in the [Project Part 2 Deliverables section](#part-2-deliverables).
+- We use Uizard platform to design the UI mockup and storyboards:
+
+https://app.uizard.io/prototypes/0j6EnKBxE0hx91086x8P
+
+https://app.uizard.io/prototypes/jKEP5adeYwf00e7AaeX7
