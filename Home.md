@@ -1,7 +1,7 @@
 # Welcome to the RaffleEvent wiki!
 
 ## Members
-| Name           | CCID   | GitHub Username     |
+|Name|CCID|GitHub Username|
 |----------------|--------|---------------------|
 | Aiden Teal  | ateal| AidenTeal|
 | Duong Huang     | dmhoang| skald1311|
