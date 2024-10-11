@@ -32,7 +32,7 @@
 
 2. **[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)**
 
-3. **[UML Diagram]**
+3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram)**
 ---
 
 ## Notes
