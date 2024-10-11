@@ -13,3 +13,5 @@
 [Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)
 
 [UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram)
+
+[Contribution](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Contribution)
