@@ -1,5 +1,15 @@
- [CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards)
+[Product Backlog](https://github.com/orgs/CMPUT301F24iconic/projects/5)
+   
+[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-(Updated))
 
- [User-Interface-Mockups-and-Storyboards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboards#storyboard-screen-descriptions)
+[UI Mockup and Storyboard ‐ User]
 
-[User-Interface-Mockups-Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-%E2%80%90-Organizer)
+[UI Mockup and Storyboard ‐ Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-and-Storyboard-%E2%80%90-Organizer)
+
+[UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin)
+
+[Feedback on Part 2]
+
+[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)
+
+[UML Diagram]
