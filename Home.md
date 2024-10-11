@@ -25,7 +25,7 @@
 
    **[UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin)** 
 
-5. **[Contributions]**  
+5. **[Contributions](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Contribution)**  
 
 ### Part 3 Deliverables
 1. **[Feedback on Part 2]**
