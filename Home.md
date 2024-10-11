@@ -17,19 +17,20 @@
 ### Part 2 Deliverables
 1. **[Product Backlog](https://github.com/orgs/CMPUT301F24iconic/projects/5)**  
    
-2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-(Updated))]**  
+2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-(Updated))**  
 
 3. **[UI Mockup and Storyboard ‐ User]**
+
    **[UI Mockup and Storyboard ‐ Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-and-Storyboard-%E2%80%90-Organizer)** 
+
    **[UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin)** 
 
-5. **Contributions**  
-   - [Link to Contributions Document](#)
+5. **[Contributions]**  
 
 ### Part 3 Deliverables
 1. **[Feedback on Part 2]**
 
-2. **[Javadocs]**
+2. **[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)**
 
 3. **[UML Diagram]**
 ---
