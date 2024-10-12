@@ -6,7 +6,7 @@
 | Aiden Teal  | ateal| AidenTeal|
 | Duong Huang     | dmhoang| skald1311|
 | Parth Dadhania      | pdadhani| PrthD|
-| Het Patal    | hetbhara| HetP1742431|
+| Het Patel    | hetbhara| HetP1742431|
 | Zhiyuan Li   | zhiyua15| ZHIYUA15|
 | Rana Thind      | ranasunj   | sunjogthind|
 
