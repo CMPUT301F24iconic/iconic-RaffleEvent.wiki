@@ -1,12 +1,11 @@
-# User Interface Mockups and Storyboard ‐ Organizer
-## Organizer Storyboard Screen Descriptions
+# Organizer Storyboard Screen Descriptions
 ![UI Mockup - Organizer 1](https://github.com/user-attachments/assets/bf4bbace-9773-4f4d-8f88-f6bc50b002f6)
 ![UI Mockup - Organizer 2](https://github.com/user-attachments/assets/c2b81777-be2e-4f0c-8cac-711a03ee03cf)
 ![UI Mockup - Organizer 3](https://github.com/user-attachments/assets/4a7438bd-8077-4a17-9f35-a2cdd6327c09)
 ![UI Mockup - Organizer 4](https://github.com/user-attachments/assets/3ddbcb54-2315-4c03-82a3-47fa4c31b643)
 ![UI Mockup - Organizer 5](https://github.com/user-attachments/assets/6d6fc50e-2016-46be-b172-3d6ef9c7c05d)
 
-## Organizer Storyboard Use Case Flows
+# Organizer Storyboard Use Case Flows
 ![UI Storyboard - Organizer 1](https://github.com/user-attachments/assets/ecf6b61f-c604-4c98-8a89-e53cb3e46ee3)
 ![UI Storyboard - Organizer 2](https://github.com/user-attachments/assets/523ee7da-bbb6-4ce7-8816-43b0da60b92a)
 ![UI Storyboard - Organizer 3](https://github.com/user-attachments/assets/1f14f8a8-8232-4daa-b0aa-c4f6c201c5a0)
