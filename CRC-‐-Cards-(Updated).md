@@ -1,3 +1,15 @@
+# User
+
+## User
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Keep a name | Facility |
+| Keep a email | |
+| Keep a phone number (optional) | |
+| Keep a profile photo | |
+| Keep the unique device information | |
+### Note: A User is the parent class that holds basic information. Entrant, Organizer, and Admin extend user to hold special roles, along with extra information pertaining to each class
+
 # Entrant
 
 ## EntrantProfileActivity
@@ -100,14 +112,9 @@
 ## Entrant
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep the entrants name | Event |
-| Keep the entrants email | Notification |
-| Keep the entrants phone number (optional) | |
-| Keep the entrants profile photo | |
-| Keep the entrants unique device information | |
-| Keep the entrants notification preferences | |
-| Keep a list of the events the entrant has joined | |
-| Keep a list of the invites the entrant has received | |
+| Keep the entrants notification preferences | Notification |
+| Keep a list of the events the entrant has joined | Events |
+| Keep a list of the invites the entrant has received | User |
 | Keep a list of all notifications the entrant has | |
 
 # Organizer
@@ -325,7 +332,7 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Keep the organizers role/permissions | Event |
 | Keep a list of the events an organizer has created | Facility |
-| Keep the organizers Facility | |
+| Keep the organizers Facility | User |
 
 # Admin
 
@@ -431,7 +438,8 @@
 ## Admin
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep the admins role/permissions | |
+| Keep the admins role/permissions | User |
+
 
 # Event
 
