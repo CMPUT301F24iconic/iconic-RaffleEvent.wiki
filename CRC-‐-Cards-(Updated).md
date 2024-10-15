@@ -3,7 +3,7 @@
 ## User
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep a name | Facility |
+| Keep a name | |
 | Keep a email | |
 | Keep a phone number (optional) | |
 | Keep a profile photo | |
