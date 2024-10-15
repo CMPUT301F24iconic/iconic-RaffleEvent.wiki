@@ -6,6 +6,7 @@
 ![UI Mockup - Organizer 5](https://github.com/user-attachments/assets/6d6fc50e-2016-46be-b172-3d6ef9c7c05d)
 
 # Organizer Storyboard Use Case Flows
+![image](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/admin-storyboards/Story%20%230.7.PNG)
 ![UI Storyboard - Organizer 1](https://github.com/user-attachments/assets/ecf6b61f-c604-4c98-8a89-e53cb3e46ee3)
 ![UI Storyboard - Organizer 2](https://github.com/user-attachments/assets/523ee7da-bbb6-4ce7-8816-43b0da60b92a)
 ![UI Storyboard - Organizer 3](https://github.com/user-attachments/assets/1f14f8a8-8232-4daa-b0aa-c4f6c201c5a0)
