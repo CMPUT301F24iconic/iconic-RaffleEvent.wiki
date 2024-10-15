@@ -17,7 +17,7 @@
 ### Part 2 Deliverables
 1. **[Product Backlog](https://github.com/orgs/CMPUT301F24iconic/projects/5)**  
    
-2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-(Updated))**  
+2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards)**  
 
 3. **[UI Mockup and Storyboard ‐ User](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User)**
 
