@@ -14,6 +14,36 @@
 | Validate edits made by the user and provide feedback if invalid edits are made | |
 | Update the values in entrant if a user confirms the action | |
 
+## EntrantEventActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the values for an Event after an entrant scans a QR Code | EntrantController |
+| Display a button allowing the entrant to join the Event waitlist | Event |
+| Display a button allowing the entrant to leave the Event waitlist | EventGeolocationRequiredActivity |
+| Redirect an Entrant to EventGeolocationRequiredActivity if geolocation is required in the event | |
+| Signal to EntrantController to add the entrant to the event waitlist | |
+
+## EventGeolocationRequiredActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a button that will allow the event access to the entrant's location | EntrantController |
+| Display a button that will decline the event access to the entrant's location | Event |
+| Signal to EventController if the Entrant allowed access to their location | |
+
+## EntrantNotificationsActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a list of notifications that the entrant has received | EntrantController |
+| Display a button allowing the Entrant to adjust their notification settings | Notification |
+
+## EntrantNotificationEditActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the current notification settings obtained from EntrantController | EntrantController |
+| Allow the editing of the values displayed | |
+| Validate any changes made to an entrant's values | |
+| Signal EntrantController to update the entrant's notification settings if the action is confirmed | |
+
 ## EntrantController
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
@@ -61,22 +91,20 @@
 
 
 
-
-
 # Organizer
 
 ## OrganizerCreateEventActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display an input allowing an organizer to enter an event title | OrganizerConnector |
-| Display an toggle input allowing an organizer to specify if geolocation is required | OrganizerCreateEventQRActivity |
+| Display a toggle input allowing an organizer to specify if geolocation is required | OrganizerCreateEventQRActivity |
 | Display a dropdown menu allowing an organizer to set a start time for the event | OrganizerEventPosterActivity |
 | Display a dropdown menu allowing an organizer to set an end time for the event | |
 | Display an input allowing an organizer to optionally specify how many entrants can join the event waitlist | |
 | Display an input allowing an organizer to provide event details | |
 | Display an upload input allowing an organizer to upload an event poster through OrganizerEventPosterActivity | |
 | Display a button allowing an organizer to link the event to a facility | |
-| Display a button allowing the organizer to confirm/save the data and redirect them to OrganizerCreateEventQRActivity to view the generated QRCode| |
+| Display a button allowing the organizer to confirm/save the data and redirect them to OrganizerCreateEventQRActivity to view the generated QRCode | |
 | Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
 | Generate a unique promotional QR code that links to the event description and event poster | |
 | Signal OrganizerController to add the event if the action is confirmed | |
@@ -84,48 +112,34 @@
 ## OrganizerCreateEventQRActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Display the event poster for the event | OrganizerController |
-| Display the event title | Event |
-| Display the event date | |
-| Display the generated scannable QR code created for the event | |
-| Display a button allowing an organizer to share the QR code to external sources | |
+| Display the values stored in Event including the generated QR code | OrganizerController |
+| Display a button allowing an organizer to share the QR code to external sources | Event |
 | Display a button allowing the organizer to save the hashed QR code data to their database and close the page | |
-| Signal OrganizerController to add the hashed QR code data to the organizer's database | |
+| Signal OrganizerController to add the hashed QR code data to the organizer's database if the action is confirmed | |
 
 ## OrganizerEventActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Obtain the event information obtained through OrganizerController | OrganizerController |
+| Obtain the event information through OrganizerController | OrganizerController |
 | Display a button allowing the organizer to edit event information in OrganizerEditEventActivity | OrganizerEditEventActivity |
-| Display the event poster | Event |
-| Display the event title | |
-| Display the event time | |
-| Display the event location | |
-| Display the description for the event | |
+| Display the values stored in Event | Event |
 | Display a button allowing the organizer to share the event information and QR code with external sources | |
 
 ## OrganizerEditEventActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Display an input allowing an organizer to change an event title | OrganizerConnector |
-| Display an toggle input allowing an organizer to change if geolocation is required | OrganizerEventPosterActivity |
-| Display a dropdown menu allowing an organizer to set a start time for the event | |
-| Display a dropdown menu allowing an organizer to set an end time for the event | |
-| Display an input allowing an organizer to optionally change how many entrants can join the event waitlist | |
-| Display an input allowing an organizer to change the event details | |
-| Display an upload input allowing an organizer to change an event poster through OrganizerEventPosterActivity | |
-| Display a button allowing an organizer to change the facility an event is linked to | |
-| Display a button allowing the organizer to confirm/save the data | |
-| Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
+| Display the values stored in Event (grabbed from OrganizerController) | OrganizerController |
+| Allow the editing of the values displayed | Event |
+| Validate any changes made to an event's values | |
 | Signal OrganizerController to update the event details if the action is confirmed | |
 
 ## OrganizerEventPosterActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display a button which will open the organizers camera roll to add an event poster | OrganizerController |
-| Display the current event poster if there is one | |
+| Display the current event poster if there is one | Event |
 | Display a button to upload the event poster | |
-| Signal OrganizerController to add the event poster to the Event object if the upload button is clicked | |
+| Signal OrganizerController to add the event poster to Event if the upload button is clicked | |
 
 ## OrganizerCreateFacilityActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
@@ -148,14 +162,10 @@
 ## OrganizerEditFacilityActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
-| Obtain the facility details from OrganizerController and populate the inputs with the data | OrganizerController |
-| Display an input allowing the organizer to change the facility name | |
-| Display an input allowing the organizer to change the facility description | |
-| Display an input allowing the organizer to change the facility location | |
-| Display an input allowing the organizer to change the available timings for events | |
-| Display an input allowing the organizer to change the maximum capacity a facility can handle | |
-| Display a button allowing the organizer to save the facility details | |
-| Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
+| Obtain the facility details from OrganizerController | OrganizerController |
+| Display the values stored in Facility | Facility |
+| Allow the editing of the values displayed | |
+| Validate any changes made to an event's values | |
 | Signal OrganizerController to update the facility details if the action is confirmed | |
 
 ## OrganizerFacilityListActivity
@@ -174,6 +184,7 @@
 | Display a button allowing the organizer to view a list of the chosen and accepted attendees for the event in OrganizerEventFinalListActivity | OrganizerEventFinalListActivity |
 | Display a button allowing the organizer to view a list of all canceled entrants in OrganizerEventCancelledListActivity | OrganizerEventCancelledListActivity |
 | Display a button allowing the organizer to view a list of all attendees, including chosen, for the event in OrganizerEventAttendeesActivity | OrganizerEventAttendeesActivity |
+| | Event |
 
 ## OrganizerEventWaitlistActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
@@ -265,7 +276,7 @@
 | Send a list of entrant locations from an Event to be displayed in OrganizerEventMapActivity | Entrant |
 | Get and keeps the most current values of a Facility | OrganizerCreateEventActivity |
 | Tell FacilitiesDB to add a new facility | OrganizerEventDrawActivity |
-| Tell FacilitiesDB about changed made in OrganizerEditFacilityActivity | OrganizerEventAttendeeCancellationActivity |
+| Tell FacilitiesDB about changes made in OrganizerEditFacilityActivity | OrganizerEventAttendeeCancellationActivity |
 | Tell the Facility class to update its values | OrganizerEventPosterActivity |
 | Store a FacilityList of all facilities in the system | OrganizerCreateFacilityActivity |
 | Send FacilityList to OrganizerFacilityListActivity | OrganizerCreateEventQRActivity |
@@ -294,10 +305,8 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Keep the organizers role/permissions | Event |
-| Keep a list of the events an organizer has created | |
-| Keep the organizers facility name | |
-| Keep the organizers facility description | |
-| Keep the organizers facility location | |
+| Keep a list of the events an organizer has created | Facility |
+| Keep the organizers Facility | |
 
 # Admin
 
@@ -404,13 +413,6 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Keep the admins role/permissions | |
-| Keep the admins unique device information | |
-| Keep the admins name | |
-| Keep the admins email | |
-| Keep the admins phone number (optional) | |
-| Keep the admins profile photo | |
-
-
 
 # Event
 
@@ -487,7 +489,7 @@
 | Get the most up to date location for a facility | Facility |
 | Get the most up to date description for a facility | AdminFacilityActivity |
 | Get the owner for a Facility | |
-| Tell FacilitiesDB to update the values for a facility| |
+| Tell FacilitiesDB to update the values for a facility | |
 | Notify Facility to update its values | |
 | Tell FacilitiesDB to delete a facility | |
 | Store a FacilityList of all facilities in the application | |
@@ -509,6 +511,9 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Keep the owner of the facility | Organizer |
-| Keep the name of the facility | |
+| Keep the name of the facility | Event |
 | Keep the description of the facility| |
 | Keep the location of the facility | |
+| Keep the available timings of the facility | |
+| Keep the capacity of the facility | |
+| Keep a list of events in the facility | |
