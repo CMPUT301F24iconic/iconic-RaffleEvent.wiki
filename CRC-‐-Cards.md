@@ -171,13 +171,22 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display an input allowing the organizer to provide a facility name | OrganizerController |
-| Display an input allowing the organizer to provide a facility description | |
+| Display an input allowing the organizer to provide a facility description | OrganizerFacilityPosterActivity |
 | Display an input allowing the organizer to provide a facility location | |
 | Display an input allowing the organizer to provide available timings for events | |
 | Display an input allowing the organizer to provide the maximum capacity a facility can handle | |
 | Display a button allowing the organizer to save the facility details | |
+| Display a button allowing the organizer to upload a facility photo in OrganizerFacilityPosterActivity | |
 | Provide error checking to ensure all inputs are valid and provide feedback for invalid inputs | |
 | Signal OrganizerController to add the facility if the action is confirmed | |
+
+## OrganizerFacilityPosterActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a button which will open the organizers camera roll to add a facility poster | OrganizerController |
+| Display the current facility poster if there is one | Facility |
+| Display a button to upload the facility poster | |
+| Signal OrganizerController to add the facility poster to Facility if the upload button is clicked | |
 
 ## OrganizerManageFacilityActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
@@ -307,6 +316,9 @@
 | Store a FacilityList of all facilities in the system | OrganizerCreateFacilityActivity |
 | Send FacilityList to OrganizerFacilityListActivity | OrganizerCreateEventQRActivity |
 | Send an event to OrganizerEditEventActivity | Notification |
+| Add a facility poster to a Facility in FacilitiesDB | |
+| Update a facility poster for a facility in FacilitiesDB | |
+| Delete a facility poster for a facility in FacilitiesDB | |
 | Tell EventsDB about changes made in OrganizerEditEventActivity | |
 | Tell EventsDB about changes made in OrganizerEventPosterActivity regarding the event poster | |
 | Tell EntrantsDB about changes made in OrganizerEventNotificationActivity | |
@@ -563,6 +575,7 @@
 | Get the most up to date location for a facility | Facility |
 | Get the most up to date description for a facility | AdminFacilityActivity |
 | Get the owner for a Facility | |
+| Get the most up to date poster for a facility | |
 | Tell FacilitiesDB to update the values for a facility | |
 | Notify Facility to update its values | |
 | Tell FacilitiesDB to delete a facility | |
@@ -590,6 +603,7 @@
 | Keep the location of the facility | |
 | Keep the available timings of the facility | |
 | Keep the capacity of the facility | |
+| Keep a poster for the facility | |
 | Keep a list of events in the facility | |
 
 # Notifications
