@@ -251,11 +251,11 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display a list of confirmed attendees obtained through OrganizerController | OrganizerController |
-| Display a list of invited (chosen) attendees obtained through OrganizerController | |
-| Display a list of declined attendees obtained through OrganizerController | |
-| Display a button for each declined attendee in the list, allowing the organizer to cancel entrants that did not sign up (in OrganizerEventAttendeeCancellationActivity) | OrganizerEventAttendeeCancellationActivity |
-| Display a button to prompt the system to draw a sample of attendees from the waitlist in OrganizerEventDrawActivity | OrganizerEventDrawActivity |
-| Display a button to prompt the system to redraw an entrant if a previously selected applicant cancels or rejects the invitation | OrganizerEventDrawActivity |
+| Display a list of invited (chosen) attendees obtained through OrganizerController | OrganizerEventAttendeeCancellationActivity |
+| Display a list of declined attendees obtained through OrganizerController | OrganizerEventDrawActivity |
+| Display a button for each declined attendee in the list, allowing the organizer to cancel entrants that did not sign up (in OrganizerEventAttendeeCancellationActivity) | OrganizerEventDrawActivity |
+| Display a button to prompt the system to draw a sample of attendees from the waitlist in OrganizerEventDrawActivity | |
+| Display a button to prompt the system to redraw an entrant if a previously selected applicant cancels or rejects the invitation | |
 
 ## OrganizerEventAttendeeCancellationActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
