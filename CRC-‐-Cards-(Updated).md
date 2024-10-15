@@ -35,32 +35,50 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display a list of notifications that the entrant has received | EntrantController |
 | Display a button allowing the Entrant to adjust their notification settings | Notification |
+| | Entrant |
 
 ## EntrantNotificationEditActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Display the current notification settings obtained from EntrantController | EntrantController |
-| Allow the editing of the values displayed | |
+| Allow the editing of the values displayed | Entrant |
 | Validate any changes made to an entrant's values | |
 | Signal EntrantController to update the entrant's notification settings if the action is confirmed | |
+
+## EntrantInvitesActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a list of Event invites obtained from EntrantController | EntrantController |
+| Display a button for each invite allowing the entrant to accept the invite | Event |
+| Display a button for each invite allowing the entrant to decline the invite | |
+| Signal to EntrantController if the Entrant accepted or declined the invitation | |
 
 ## EntrantController
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Store the entrant being viewed | EntrantProfileActivity |
-| Get and keep the most current values in Entrant | EntrantDB |
+| Get the most up to date event details for the event that the entrant scanned | Event |
+| Get and keep the most current values in Entrant | EntrantDB | 
 | Get the most up to date name for the entrant from EntrantDB | Entrant |
-| Get the most up to date email for the entrant from EntrantDB | |
-| Get the most up to date phone number for the entrant from EntrantDB | |
-| Get the most up to date profile photo for the entrant from EntrantDB | |
+| Get the most up to date email for the entrant from EntrantDB | Notification |
+| Get the most up to date phone number for the entrant from EntrantDB | EventsDB |
+| Get the most up to date profile photo for the entrant from EntrantDB | EventDB |
 | Get the most up to date notification settings for the entrant from EntrantDB | |
+| Get the most up to date event invites for the entrant from EntrantDB | |
 | Store an EntrantList which is composed of all Entrants in EntrantDB | |
+| Store an InvitesList which is composed of all event invites the entrant has in EntrantDB | |
+| Store a NotificationList which is composed of all notifications the entrant has in EntrantDB | |
+| Tell EventsDB to add an entrant to an Event waitlist | |
 | Tell EntrantDB to update the entrants information | |
 | Tell EntrantDB to delete an Entrant | |
 | Generate a profile photo for the Entrant | |
 | Tell EntrantDB to add the generated profile photo | |
 | Tell the Entrant class to update its values | |
 | Send an Entrant to EntrantProfileActivity to be displayed | |
+| Send an Event to EntrantEventActivity to be displayed | |
+| Send an InvitesList to an Entrant to be displayed in EntrantInvitesActivity | |
+| Send the most up to date notification settings to EntrantNotificationsActivity | |
+| Tell EntrantDB to update the entrant's notification settings if changes are made in EntrantNotificationEditActivity | |
 | Tell the EntrantDB about changes made in EntrantProfileActivity | |
 
 ## EntrantDB
@@ -68,6 +86,7 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Create a new entrant with a name, email, and optional phone number | EntrantDBConnector |
 | Save a custom profile photo for the entrant | Entrant |
+| Save and delete the notifications for the entrant | Notification |
 | Update the values of the entrant in the Firebase Firestore Database | |
 | Delete values for an entrant in the Firebase Firestore Database | |
 | Update notification preferences for the entrant in the Firebase Firestore Database | |
@@ -82,14 +101,14 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Keep the entrants name | Event |
-| Keep the entrants email | |
+| Keep the entrants email | Notification |
 | Keep the entrants phone number (optional) | |
 | Keep the entrants profile photo | |
 | Keep the entrants unique device information | |
 | Keep the entrants notification preferences | |
 | Keep a list of the events the entrant has joined | |
-
-
+| Keep a list of the invites the entrant has received | |
+| Keep a list of all notifications the entrant has | |
 
 # Organizer
 
@@ -218,7 +237,7 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Displays an input allowing the organizer to customize a notification to send to entrants | OrganizerController |
-| Display a dropdown menu allowing the organizer to choose who the notification should be sent to (waitlist, cancelled, chosen) | |
+| Display a dropdown menu allowing the organizer to choose who the notification should be sent to (waitlist, cancelled, chosen) | Notification |
 | Display a button allowing the organizer to send the notification | |
 | Validate edits made by the organizer and provide feedback if invalid edits are made | |
 | Send the notification if the organizer confirms the action | |
@@ -280,7 +299,7 @@
 | Tell the Facility class to update its values | OrganizerEventPosterActivity |
 | Store a FacilityList of all facilities in the system | OrganizerCreateFacilityActivity |
 | Send FacilityList to OrganizerFacilityListActivity | OrganizerCreateEventQRActivity |
-| Send an event to OrganizerEditEventActivity | |
+| Send an event to OrganizerEditEventActivity | Notification |
 | Tell EventsDB about changes made in OrganizerEditEventActivity | |
 | Tell EventsDB about changes made in OrganizerEventPosterActivity regarding the event poster | |
 | Tell EntrantsDB about changes made in OrganizerEventNotificationActivity | |
@@ -442,6 +461,7 @@
 | Tell EventsDB to make changes (update) for the values of an event | |
 | Tell EventsDB to delete an event | |
 | Store an EventsList of all events in the application | |
+| Draw entrants from the waitlist at a certain time before the event start date and send the entrants invites to accept | |
 
 ## EventsDB
 | **Responsibilities**                                                                                | **Collaborators**       |
@@ -517,3 +537,12 @@
 | Keep the available timings of the facility | |
 | Keep the capacity of the facility | |
 | Keep a list of events in the facility | |
+
+# Notifications
+
+## Notification
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Keep the notification message | Organizer |
+| Keep the notification sender | Event |
+| Keep the event the notification pertains to | |
