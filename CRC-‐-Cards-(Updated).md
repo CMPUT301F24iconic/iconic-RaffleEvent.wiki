@@ -353,8 +353,8 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Displays a list of events and the values stored in Event obtained from EventList (from AdminController) | AdminController |
 | Displays a list of entrant profiles and the values stored Entrant obtained from EntrantList (from EntrantController) | AdminManagementEventDeleteActivity |
-| Displays a list of event posters and the values stored in EventPoster obtained from EventPosterList (from EventController) | AdminManagementEntrantDeleteActivity |
-| Displays a list of hashed QR codes and the values stored in QRCode obtained from QRCodeList (from QRController) | AdminManagementPosterDeleteActivity | 
+| Displays a list of event posters and the values stored in EventPoster obtained from EventPosterList (from EventController) | AdminManagementPosterDeleteActivity |
+| Displays a list of hashed QR codes and the values stored in QRCode obtained from QRCodeList (from QRController) | AdminManagementEntrantDeleteActivity | 
 | Displays a button for each item in EventList allowing the admin to delete the event in AdminManagementEventDeleteActivity | AdminManagementQRCodeDeleteActivity |
 | Displays a button for each item in EntrantList allowing the admin to delete the entrant in AdminManagementEntrantDeleteActivity | |
 | Displays a button for each item in EventPosterList allowing the admin to delete the image in AdminManagementPosterDeleteActivity | |
@@ -389,6 +389,50 @@
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Displays the values stored in Event for a specific event in EventList (from AdminController) | AdminController |
 
+## AdminEventSearchActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a set of filter options an admin can select to search for an event | Event |
+| Display a list of events generated from the filtered search | AdminController |
+
+## AdminEventMapActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Show a map with the location of the event | AdminController |
+| Show the entrants location if geolocation is enabled | Event |
+| Show a button that will bring up the participant list for the event if clicked in AdminEventListActivity | AdminEventListActivity |
+
+## AdminEventListActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Show a list of all participants in an event | Event |
+| Display a button allowing an admin to view a participants information in AdminParticipantInfoActivity | AdminParticipantInfoActivity | 
+| Display a button allowing an admin to delete a participant | AdminController |
+| If an admin deletes a participant and confirms the action, remove the participant from the database | |
+
+## AdminParticipantInfoActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display values obtained from Entrant through AdminController | AdminController |
+
+## AdminEventManagementActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display a button allowing an access a list of all facilities | AdminController |
+| Display a button allowing an admin to access a participant list for a facility in AdminEventListActivity | AdminEventListActivity |
+| Display a button allowing an admin to access the map for an event in AdminEventMapActivity | AdminEventMapActivity |
+| Display a button allowing an admin to access event details in AdminEventDetailsActivity | AdminEventDetailsActivity |
+| Display a button allowing an admin to access the event poster for an event in AdminEventPosterActivity | AdminEventPosterActivity |
+
+## AdminEventPosterActivity
+| **Responsibilities**                                                                                | **Collaborators**       |
+|------------------------------------------------------------------------------------------------------|-------------------------|
+| Display the current poster for an event obtained through AdminController | AdminController |
+| Allow the admin to delete the poster | Event |
+| Allow the admin to upload a new poster through their camera roll | |
+| Notify AdminController if an admin deletes or updates an event poster | |
+
+
 ## AdminController
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
@@ -402,8 +446,15 @@
 | Get and store the most up to date list of entrants from EntrantList | EventDB |
 | Get and store the most up to date list of events from EventList | Event |
 | Get and store the most up to date list of posters from PosterList | FacilityDB |
-| Get and store the most up to date list of posters from QRCodeList | |
+| Get and store the most up to date list of posters from QRCodeList | AdminEventManagementActivity |
+| Get and store the most up to date values for an Event | AdminEventSearchActivity |
+| Send an Event to AdminEventManagementActivity | |
+| Tell EventsDB about changes made in AdminEventManagementActivity | |
+| Send the most up to date poster information for an event to AdminEventPosterActivity | |
+| Send the most up to date entrant info to AdminParticipantInfoActivity | |
 | Store the most up to date list of facilities from FacilityList | |
+| Get and store a list of events based on search criteria provided in AdminEventSearchActivity | |
+| Send an updated events list to be displayed in AdminEventSearchActivity | |
 | Tell EntrantDB to delete an entrant | |
 | Tell EventDB to delete an event | |
 | Tell EventDB to delete a poster | |
@@ -479,8 +530,6 @@
 | Delete an event from the Firebase Firestore Database | Organizer |
 | Get the event values from the Firebase Firestore Database | EventController |
 
-
-
 ## EventsDBConnector
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
@@ -503,9 +552,6 @@
 | Keep a list of all the cancelled entrants for the event | |
 | Keep a list of the entrants who are enrolled for the event | |
 | Keep a list of the locations the entrants were positioned at when joining the waitlist for the event | |
-
-
-
 
 # Facility
 
