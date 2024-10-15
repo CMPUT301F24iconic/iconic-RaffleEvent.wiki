@@ -4,7 +4,7 @@
 |Name|CCID|GitHub Username|
 |----------------|--------|---------------------|
 | Aiden Teal  | ateal| AidenTeal|
-| Duong Huang     | dmhoang| skald1311|
+| Manh Duong Hoang     | dmhoang| skald1311|
 | Parth Dadhania      | pdadhani| PrthD|
 | Het Patel    | hetbhara| HetP1742431|
 | Zhiyuan Li   | zhiyua15| ZHIYUA15|
