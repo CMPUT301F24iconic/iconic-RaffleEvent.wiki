@@ -2,7 +2,7 @@
    
 [CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-(Updated))
 
-[UI Mockup and Storyboard ‐ User] (https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User)
+[UI Mockup and Storyboard ‐ User](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User)
 
 [UI Mockup and Storyboard ‐ Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-and-Storyboard-%E2%80%90-Organizer)
 
