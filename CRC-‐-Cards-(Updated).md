@@ -216,9 +216,9 @@
 | **Responsibilities**                                                                                | **Collaborators**       |
 |------------------------------------------------------------------------------------------------------|-------------------------|
 | Displays a waitlist containing the entrants name and email obtained through OrganizerController | OrganizerController |
-| Display a button allowing the organizer to edit the number of entrants that can join the waitlist in OrganizerEventWaitlistLimitActivity |
-| Display a button allowing the organizer to view the locations where entrants joined the event from in OrganizerEventMapActivity | OrganizerEventMapActivity |
-| Display a button allowing the organizer to set and send a notification to all entrants on the waitlist in OrganizerEventNotificationActivity | OrganizerEventNotificationActivity |
+| Display a button allowing the organizer to edit the number of entrants that can join the waitlist in OrganizerEventWaitlistLimitActivity | OrganizerEventMapActivity |
+| Display a button allowing the organizer to view the locations where entrants joined the event from in OrganizerEventMapActivity | OrganizerEventNotificationActivity |
+| Display a button allowing the organizer to set and send a notification to all entrants on the waitlist in OrganizerEventNotificationActivity | |
 
 ## OrganizerEventWaitlistLimitActivity
 | **Responsibilities**                                                                                | **Collaborators**       |
