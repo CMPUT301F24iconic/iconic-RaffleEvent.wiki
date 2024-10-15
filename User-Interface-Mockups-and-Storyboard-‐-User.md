@@ -11,7 +11,9 @@
 
 
 ## User UI Storyboard
+![image](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/admin-storyboards/Story%20%230.6.PNG)
 ![image](https://github.com/user-attachments/assets/4c847d7a-0dd4-45ae-b1d8-e2b7b99313b5)
+
 
 ![image](https://github.com/user-attachments/assets/682fe843-6ce7-4e16-a4ec-fd1e940ea4a6)
 ![image](https://github.com/user-attachments/assets/419e4a50-5377-44d7-a730-1b59ba536371)
