@@ -14,4 +14,4 @@
 
 [UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram)
 
-[Contribution](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Contribution)
+[[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)
