@@ -8,7 +8,7 @@
 
 [UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin)
 
-[Feedback on Part 2]
+[Feedback on Part 2](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Part-2-Feedback)
 
 [Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)
 
