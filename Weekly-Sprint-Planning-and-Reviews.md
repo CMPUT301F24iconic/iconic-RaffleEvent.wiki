@@ -27,7 +27,7 @@ TA Feedback: Still needing to address part 2 feedback. Also need to ensure navig
 * Manh Duong Hoang:
 * Parth Dadhania: In charge of creating UI and backend functionalities for the Organizers. Added UI for different lists, manage events, creating a new event and creating/editing facility. Added functionality to generate different lists for organizers. Edited and refined Javadocs.
 * Het Patel: In charge of handling backend for generating and fetching different lists for organizers, creating a facility, creating/editing facility. Added functionality for randomly sampling entrants from the waiting list. Added and fixed unit tests.
-* Zhiyuan Li:
+* Zhiyuan Li: Modified the project structure to follow the MVC pattern, reorganizing classes into appropriate folders for controllers, models, and views. Added new layout files for various user stories, ensuring consistent structure and reusable components for future development.
 * Rana Thind:
 
 User Stories Completed: US 02.02.03, US 01.08.01, US 02.01.03, US 03.05.01, US 03.04.01, US 03.02.01, US 03.01.01, US 02.06.03, US 02.06.02, US 02.06.01, US 02.05.02, US 02.01.01, US 01.06.01, US 01.06.02, US 01.04.03, US 01.04.02, US 01.04.01, US 01.03.03, US 01.03.02, US 01.03.01, US 01.01.02
