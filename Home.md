@@ -19,11 +19,11 @@
    
 2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards)**  
 
-3. **[UI Mockup and Storyboard ‐ User](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User)**
+3. **[UI Mockup and Storyboard ‐ User](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User-(Old-%E2%80%90-Do-not-check))**
 
-   **[UI Mockup and Storyboard ‐ Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-and-Storyboard-%E2%80%90-Organizer)** 
+   **[UI Mockup and Storyboard ‐ Organizer](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockup-and-Storyboard-%E2%80%90-Organizer-(Old-%E2%80%90-Do-not-check))** 
 
-   **[UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin)** 
+   **[UI Mockup and Storyboard ‐ Admin](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-Admin-(Old-%E2%80%90-Do-not-check))** 
 
 5. **[Contributions](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Contribution)**  
 
