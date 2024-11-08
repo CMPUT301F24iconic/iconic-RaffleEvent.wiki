@@ -8,8 +8,11 @@
 * Zhiyuan Li: Modified the project structure to follow the MVC pattern, reorganizing classes into appropriate folders for controllers, models, and views. Added new layout files for various user stories, ensuring consistent structure and reusable components for future development.
 * Rana Thind:
 
-User Stories Completed: None this week, just setting up project structure
-TA Feedback: Address part 2 feedback, specifically with the UI disconnect between organizers, admins, and entrants. Make the UI seamless and connected for all roles.
+User Stories Completed:
+
+* None this week, just setting up the project structure
+
+**TA Feedback: Address part 2 feedback, specifically with the UI disconnect between organizers, admins, and entrants. Make the UI seamless and connected for all roles.**
 
 # Week 2 (October 23th to October 30th)
 * Aiden Teal: Setup user creation and device identification. Created welcome screen, create user screen, and role selection screen. Set up backend for device and role recognition, navigating users to the appropriate pages. Also setup map functionality, allowing organizers to view a google maps of where entrants joined a waitlist from.
@@ -29,8 +32,15 @@ Added all required APIs for the project by updating Gradle files, including QR s
 Deleted unused files and added workflow actions for CI with GitHub Actions, including Javadoc, Android CI, and page testing.
 * Rana Thind:
 
-User Stories Completed: US 01.02.01, US 01.02.02, US 01.03.03, US 01.07.01, US 02.02.02
-TA Feedback: Still needing to address part 2 feedback. Also need to ensure navigation is working on all pages. Profile page is missing navigation bars so must add that. Ensure main page only shows the events an entrant is in a waitlist for. Also be sure to make sure that organizers can see their created events as well. 
+User Stories Completed:
+
+* US 01.02.01: Entrant wants to provide personal information, including name, email, and optional phone number, in the app.
+* US 01.02.02: Entrant wants to update their personal information, such as name, email, and contact information, on their profile.
+* US 01.03.03: Entrant's profile picture is automatically generated based on their profile name if they haven't uploaded a profile image.
+* US 01.07.01: Entrant wants to view their upcoming events and event details on their profile.
+* US 02.02.02: Organizer can edit event details after creating the event.
+
+**TA Feedback: Still needing to address part 2 feedback. Also need to ensure navigation is working on all pages. Profile page is missing navigation bars so must add that. Ensure main page only shows the events an entrant is in a waitlist for. Also be sure to make sure that organizers can see their created events as well. **
 
 # Week 3 (October 30th to November 8th)
 * Aiden Teal: Implemented some firebase testing for basic model functions. Incorporated backend for many features across the app. Ensure QR scanner is working and opens event details page. Set up geolocation backend to prompt user for geolocation access if an event requires it. Setup backend for event and facility creation. Implemented checking to ensure user has a facility before creating an event. Implemented checks to ensure user has a valid name email and phone number before joining an event, preventing them from joining if they do not. Added javadocs to most activities and models. Updated storyboard and screen diagrams to reflect updated changes. Added navigation abilities to various pages.
@@ -42,7 +52,6 @@ Enhanced the welcome page with a more visually appealing UI.
 Updated AndroidManifest.xml to include necessary permissions and activity declarations.
 Configured Firebase storage rules to grant access to the local gallery for avatar uploads.
 Created 16 Java classes and XML layout files across controller, model, view, and layout/drawable folders to support Admin functionalities:
-User Stories:
 * > US 03.01.01: Allow admins to remove events.
 * > US 03.02.01: Allow admins to remove profiles.
 * > US 03.03.01: Allow admins to remove images.
