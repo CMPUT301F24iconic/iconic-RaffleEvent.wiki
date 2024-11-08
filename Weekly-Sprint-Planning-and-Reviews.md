@@ -1,5 +1,3 @@
-## Weekly sprint plans and reviews
-
 # Week 1 (October 16th to October 23rd)
 * Aiden Teal: In charge of setting up a firebase project for the application and connecting it to our android studio project. Defined some attributes for Event, User, and Facility classes
 * Manh Duong Hoang:
