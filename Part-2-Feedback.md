@@ -1,4 +1,4 @@
-CMPUT 301 Team Iconic Project Part 2 Feedback
+## **CMPUT 301 Team Iconic Project Part 2 Feedback**
 (red part is the part that you must fix, black part is some of my recommendations that you could fix)
 
 
