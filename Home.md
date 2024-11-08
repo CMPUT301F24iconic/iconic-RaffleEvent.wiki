@@ -28,11 +28,13 @@
 5. **[Contributions](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Contribution)**  
 
 ### Part 3 Deliverables
-1. **[Feedback on Part 2]**
+1. **[Feedback on Part 2/Updated UI and storyboards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI)**
 
 2. **[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)**
 
 3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram)**
+
+4. **[Weekly Sprint Planning and Reviews]()**
 ---
 
 ## Notes
