@@ -30,5 +30,5 @@ Het Patel:
 Zhiyuan Li:
 Rana Thind:
 
-User Stories Completed: US 01.02.01, US 01.02.02, US 01.03.03, US 01.07.01, US 02.02.02
-TA Feedback:
+User Stories Completed: US 02.02.03, US 01.08.01, US 02.01.03, US 03.05.01, US 03.04.01, US 03.02.01, US 03.01.01, US 02.06.03, US 02.06.02, US 02.06.01, US 02.05.02, US 02.01.01, US 01.06.01, US 01.06.02, US 01.04.03, US 01.04.02, US 01.04.01, US 01.03.03, US 01.03.02, US 01.03.01, US 01.01.02
+TA Feedback: Publish updated feedback on UI from part 2 and keep working on user stories.
