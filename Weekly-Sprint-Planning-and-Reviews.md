@@ -5,7 +5,7 @@
 * Manh Duong Hoang:
 * Parth Dadhania: In charge of creating and setting up the basic structure for the app and generating models(firebase).
 * Het Patel: In charge of creating and setting up the basic structure for the app and generating models(firebase).
-* Zhiyuan Li:
+* Zhiyuan Li: Modified the project structure to follow the MVC pattern, reorganizing classes into appropriate folders for controllers, models, and views. Added new layout files for various user stories, ensuring consistent structure and reusable components for future development.
 * Rana Thind:
 
 User Stories Completed: None this week, just setting up project structure
@@ -16,7 +16,17 @@ TA Feedback: Address part 2 feedback, specifically with the UI disconnect betwee
 * Manh Duong Hoang:
 * Parth Dadhania: In charge of designing UI components for Event List, Event Details, Top and Bottom navbars and other reusable UI components, Geolocation screen.
 * Het Patel: In charge of attaching functionality(backend controllers/models) for the UI of Event List and Event Details. Added sidebar and navbar buttons functionality.
-* Zhiyuan Li:
+* Zhiyuan Li: Added a profile section that fulfills user requirements to manage and update profile information. Specifically worked on:
+User Stories:
+* > US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+* > US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
+* > US 01.03.01 As an entrant I want to upload a profile picture for a more personalized experience
+* > US 01.03.02 As an entrant I want remove profile picture if need be
+* > US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.
+* > as well as US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin (updated later for week 3)
+Integrated QR scanner API for reading event QR codes and added an avatar generator API for profile pictures.
+Added all required APIs for the project by updating Gradle files, including QR scanner, geolocation map, QR code generation, and Firebase connection.
+Deleted unused files and added workflow actions for CI with GitHub Actions, including Javadoc, Android CI, and page testing.
 * Rana Thind:
 
 User Stories Completed: US 01.02.01, US 01.02.02, US 01.03.03, US 01.07.01, US 02.02.02
@@ -27,8 +37,43 @@ TA Feedback: Still needing to address part 2 feedback. Also need to ensure navig
 * Manh Duong Hoang:
 * Parth Dadhania: In charge of creating UI and backend functionalities for the Organizers. Added UI for different lists, manage events, creating a new event and creating/editing facility. Added functionality to generate different lists for organizers. Edited and refined Javadocs.
 * Het Patel: In charge of handling backend for generating and fetching different lists for organizers, creating a facility, creating/editing facility. Added functionality for randomly sampling entrants from the waiting list. Added and fixed unit tests.
-* Zhiyuan Li: Modified the project structure to follow the MVC pattern, reorganizing classes into appropriate folders for controllers, models, and views. Added new layout files for various user stories, ensuring consistent structure and reusable components for future development.
+* Zhiyuan Li: Added additional QR screen features: flashlight, cancel button, and gallery button for QR code input from images. Refined the QR code activity functionality.
+Enhanced the welcome page with a more visually appealing UI.
+Updated AndroidManifest.xml to include necessary permissions and activity declarations.
+Configured Firebase storage rules to grant access to the local gallery for avatar uploads.
+Created 16 Java classes and XML layout files across controller, model, view, and layout/drawable folders to support Admin functionalities:
+User Stories:
+* > US 03.01.01: Allow admins to remove events.
+* > US 03.02.01: Allow admins to remove profiles.
+* > US 03.03.01: Allow admins to remove images.
+* > US 03.04.01: Enable admins to browse events.
+* > US 03.05.01: Enable admins to browse profiles.
+* > US 03.06.01: Enable admins to browse images.
+* > US 03.07.01: Allow admins to remove inappropriate facilities.
 * Rana Thind:
 
-User Stories Completed: US 02.02.03, US 01.08.01, US 02.01.03, US 03.05.01, US 03.04.01, US 03.02.01, US 03.01.01, US 02.06.03, US 02.06.02, US 02.06.01, US 02.05.02, US 02.01.01, US 01.06.01, US 01.06.02, US 01.04.03, US 01.04.02, US 01.04.01, US 01.03.03, US 01.03.02, US 01.03.01, US 01.01.02
-TA Feedback: Publish updated feedback on UI from part 2 and keep working on user stories.
+User Stories Completed:
+
+- **US 02.02.03**: Organizer can view a list of participants who joined the event waitlist.
+- **US 01.08.01**: Entrant wants to use QR code to join the event waitlist.
+- **US 02.01.03**: Organizer can create a facility and link it to events.
+- **US 03.05.01**: Administrator can browse and view user profiles.
+- **US 03.04.01**: Administrator can browse and view events.
+- **US 03.02.01**: Administrator can remove user profiles from the application.
+- **US 03.01.01**: Administrator can remove events from the application.
+- **US 02.06.03**: Organizer can sample and select random entrants from a waitlist for giveaways.
+- **US 02.06.02**: Organizer can view the full waitlist for their events.
+- **US 02.06.01**: Organizer can search and filter entrants within the event’s waitlist.
+- **US 02.05.02**: Organizer can edit the details of an existing facility.
+- **US 02.01.01**: Organizer can create new events after setting up a facility.
+- **US 01.06.01**: Entrant wants to enable notifications for event updates.
+- **US 01.06.02**: Entrant wants to manage notification preferences for winning or losing an event.
+- **US 01.04.03**: Entrant wants to update their profile picture.
+- **US 01.04.02**: Entrant wants to remove their profile picture.
+- **US 01.04.01**: Entrant wants to upload a profile picture for a personalized experience.
+- **US 01.03.03**: Entrant’s profile picture is generated automatically based on their name if not provided.
+- **US 01.03.02**: Entrant can remove their profile picture.
+- **US 01.03.01**: Entrant can upload a profile picture for personalization.
+- **US 01.01.02**: Entrant wants to leave the waiting list for a specific event. 
+
+**TA Feedback: Publish updated feedback on UI from part 2 and keep working on user stories.**
