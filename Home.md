@@ -30,7 +30,7 @@
 ### Part 3 Deliverables
 1. **[Feedback on Part 2/Updated UI and storyboards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-3-UI-Mockups))**
 
-2. **[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/javadoc)**
+2. **[Javadocs](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/tree/main/docs/javadocs)**
 
 3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram)**
 
