@@ -37,7 +37,7 @@
 4. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 
 ### Part 4 Deliverables
-1. **[Feedback on Part 3](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Feeback-of-Part-3)
+1. **[Feedback on Part 3](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Feeback-of-Part-3)**
 
 ---
 ## Notes
