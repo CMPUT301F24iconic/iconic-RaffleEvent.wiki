@@ -84,3 +84,23 @@ User Stories Completed:
 - **US 01.01.02**: Entrant wants to leave the waiting list for a specific event. 
 
 **TA Feedback: Publish updated feedback on UI from part 2 and keep working on user stories.**
+
+Week 4, 5 and 6 (November 10th to December 1st)
+Zhiyuan:
+Changed profile in a view to increase user comfort and record-keeping.
+Added the callback parameter in the updateProfile method of UserController to save the profile information successfully.
+Added logic to hide/show "Remove Photo" button based on whether the user has a profile photo.
+Improved Avatar Display: By default, it will fall to the Avatar if there isn't a photo uploaded or the photo is deleted.
+Improved back navigation handling to prompt user in case of unsaved changes
+Fixed bug of "Save" button showing/ hide regarding on changes in profile data
+### Improved QR scanner functionality and user interface
+Fixed Camera Preview so the image of the QR code isn't shrinking/distorted.
+Added a flashlight feature to enhance readability of a QR code in low-light conditions.
+In the absence of any QR code detection, the app performs error handling by sending an informative alert to the user.
+Scanning Wave animation was enhanced by adding a transparent gradient while the wave moves so it shows up better.
+### Improving Event Creation
+Added poster preview dialog before saving to allow the user to see how the uploaded poster image will appear.
+Changed the logic of isValid so that event time would always be posterior than the start time.
+### Improve UI testing:
+Added new test cases to existing UI tests which will further increase the quality and reliability of the application.
+Focus on testing key user flows and interactions. Code comments This time, more Javadoc classes for code documentation were generated within the View folder.
