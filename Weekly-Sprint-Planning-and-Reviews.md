@@ -105,8 +105,10 @@ Zhiyuan:
 * Added new test cases to existing UI tests which will further increase the quality and reliability of the application.
 * Focus on testing key user flows and interactions. Code comments This time, more Javadoc classes for code documentation were generated within the View folder.
 
-Aiden Teal
+Aiden Teal:
 
-Parth Dadhania
+Parth Dadhania:
 
-Het Patal
+Het Patal:
+
+Manh Duong Hoang:
