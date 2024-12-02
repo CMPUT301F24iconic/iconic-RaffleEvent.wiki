@@ -452,3 +452,15 @@
 | Manages the navigation between different parts of the app (home, profile, QR, settings).                                      | NotificationSettingsActivity, EventListActivity, QRScannerActivity, ProfileActivity |
 | Initializes the user controller and fetches user profile information from Firebase.                                           |     UserControllerViewModel                          |
 | Handles back button and other footer buttons' click events.                                                                    |                                  |
+
+## NotificationSettingsActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays and manages user notification preferences (win, lose, enable notifications).                                          | UserController              |
+| Initializes views (switches, buttons) and sets up listeners for user interactions.                                             | UserControllerViewModel           |
+| Saves and updates the user's notification settings when the save button is clicked.                                           |      User        |
+| Loads and displays the user's current notification preferences.                                                               |                   |
+| Handles user interactions with notification switches and navigation buttons.                                                   | NotificationsActivity, EventListActivity, QRScannerActivity, ProfileActivity |
+| Ensures that the save button is visible when changes to notification preferences are made.                                    |                                |
+| Manages navigation to other activities such as `NotificationsActivity`.                                                        |                                  |
+| Checks for notification permission (POST_NOTIFICATIONS) when enabling notifications.                                          |        |
