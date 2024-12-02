@@ -338,6 +338,15 @@
 | Launches the corresponding activity when a role is selected (e.g., EventListActivity for Entrant/Organizer or AdminHubActivity for Admin). |                                    |
 | Initializes the UI and listens for role selection events when the activity is created.                                       |                                    |
 
+# Facility
 
+## Facility
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Represents a facility associated with an event, containing details such as name, location, additional info, and creator.    | User                               |
+| Stores the unique ID, name, location, and creator (organizer) for each facility.                                             |    Firestore                                 |
+| Provides getters and setters for the facility's attributes such as ID, name, location, additional info, and creator.        |                                    |
+| Supports serialization for Firestore data storage and retrieval.                                                              |                         |
+| Initializes the facility with required fields: name, location, and creator.                                                  |                              |
 
 
