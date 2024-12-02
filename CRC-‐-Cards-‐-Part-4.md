@@ -101,3 +101,15 @@
 | Cleans up resources when the activity is destroyed.                                                                                                                                           |                                       |
 | Retrieves the unique user identifier for the device based on secure settings.                                                                                                                |                                       |
 | Retrieves and initializes the UserController to manage user-specific actions.                                                                                                                |                                       |
+
+## EventListForAdminActivity
+| **Responsibilities**                                                                                                                                                                         | **Collaborators**                     |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| Displays a list of events available to the admin user and allows navigation to other sections such as QR scanner, profile, and notifications.                                                 | EventController                       |
+| Refreshes the event list when the activity resumes.                                                                                                                                           | EventAdapter                          |
+| Initializes views, controllers, and listeners for user interactions.                                                                                                                          | Event                                 |
+| Loads the list of all events from the database and updates the UI (RecyclerView).                                                                                                            | UserController                        |
+| Sets up navigation and UI interactions, including handling event list item clicks and other user actions.                                                                                      | User               |
+| Initializes necessary controllers such as EventController and UserController.                                                                                                                 |                               |
+| Retrieves the unique user identifier based on the device's secure settings.                                                                                                                   |                                       |
+| Cleans up resources when the activity is destroyed.                                                                                                                                           |                                       |
