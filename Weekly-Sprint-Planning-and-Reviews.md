@@ -122,6 +122,7 @@ User Stories Completed:
 
 ### Admin functionalities:
 * Updated delete facility and associated events (posters + QRCodes) functionality for admin.
+* Fix facility deletion errors.
 * Minor fixes in logic and backend in the admin functionality.
 
 ## Het Patel:
