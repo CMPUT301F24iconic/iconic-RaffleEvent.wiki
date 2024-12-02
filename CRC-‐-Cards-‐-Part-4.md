@@ -634,7 +634,8 @@
 
 # Miscellaneous
 
-## MainActivity | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+## MainActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  | 
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
 | Initializes the user controller and sets up the app for user interaction.                                                    | UserControllerViewModel            | 
 | Checks if the user exists and navigates to the appropriate screen based on their role.                                        | UserController                    | 
