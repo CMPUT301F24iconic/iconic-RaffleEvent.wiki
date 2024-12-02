@@ -384,3 +384,15 @@
 | Prefills the form with existing facility details if updating an existing facility.                                            |                           |
 | Handles errors during facility creation and updates, displaying relevant messages to the user.                                |                              |
 | Initializes the controllers and sets up listeners for the save button and navigation buttons.                                 |  |
+
+
+## FacilityAdapter
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of facilities in a RecyclerView.                                                                               | Facility                           |
+| Binds each facility's data to a view (name, location, creator) in the RecyclerView item.                                      |     FacilityViewHolder            |
+| Listens for item clicks on the facility and triggers a callback.                                                              |                |
+| Updates the list of facilities and refreshes the RecyclerView display.                                                        |                      |
+| Provides an interface for handling item clicks on facility list items.                                                         |                 |
+| Creates and binds view holders for facility items in the RecyclerView.                                                         |                 |
+| Sets the item click listener for facilities.                                                                                   |                 |
