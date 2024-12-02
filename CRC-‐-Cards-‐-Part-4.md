@@ -646,7 +646,8 @@
 | Displays toast messages for errors or important information.                                                                  |                            | 
 | Cleans up resources when the activity is destroyed.                                                                            |                                |
 
-## MapActivity | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+## MapActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  | 
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
 | Displays a map showing the locations of entrants for a specific event.                                                          | EventController                    | 
 | Initializes the map and retrieves event details such as event ID and title.                                                     |     GoogleMap              | 
