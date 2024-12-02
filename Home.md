@@ -32,7 +32,7 @@
 
 2. **[Javadocs](https://cmput301f24iconic.github.io/index.html)**
 
-3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram#uml-diagram-project-part-3)**
+3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-3)**
 
 4. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 
