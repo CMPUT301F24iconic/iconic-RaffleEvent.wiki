@@ -670,8 +670,26 @@
 | Ensures that only authenticated users can access administrative functionalities (though password check is commented out).    |       EventListForAdminActivity                         | 
 | Initializes UI elements and sets up listeners for the buttons in the admin hub.                                                |                                | 
 
+## DrawerHelper
+| **Responsibilities**                                                                                                         | **Collaborators**                  | 
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
+| Sets up the navigation drawer, including user profile and menu buttons.                                                        | UserController, FacilityController  | 
+| Fetches and displays user information in the navigation drawer, including profile photo and admin panel.                     | User                               | 
+| Configures menu items for "Create Event" and "Create Facility" actions based on user data.                                     | CreateEventActivity, CreateFacilityActivity | 
+| Handles the display and navigation of admin panel features, if the user has admin privileges.                                 | UserListActivity, EventListForAdminActivity, QRCodeGalleryActivity, FacilityListForAdminActivity | 
+| Sets up event listener for profile photo to navigate to the ProfileActivity.                                                   | ProfileActivity                    | 
+| Sets up event listeners for admin and menu buttons for managing users, events, QR codes, and facilities.                      | UserListActivity, EventListForAdminActivity, QRCodeGalleryActivity, FacilityListForAdminActivity | 
+| Displays a fallback avatar or default profile photo if the user has no profile image.                                         | AvatarGenerator             | 
+| Displays an error message in case of failure to fetch user data or facility information.                                      |                              | 
 
-
+## AvatarGenerator | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
+| Generates a circular avatar image using the user's initials.                                                                  | Bitmap, Canvas, Paint              | 
+| Draws a colored circle and the user's initials inside it based on the provided name.                                           |                                    | 
+| Creates a unique color for each avatar based on the user's name.                                                              |                                    | 
+| Extracts initials from the user's name to display within the avatar.                                                           |                                    | 
+| Handles the case where the user's name is null or empty by creating a default avatar.                                          |                                    | 
+| Returns a Bitmap representing the generated avatar image with initials centered inside.                                        |                                    | 
 
 
 
