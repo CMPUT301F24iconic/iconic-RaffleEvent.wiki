@@ -43,7 +43,7 @@
 
 3. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-%E2%80%90-Part-4)**
 
-4. **[UI Mockup and Storyboard](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-3-UI-Mockups))**
+4. **[UI Mockup and Storyboard](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-4-UI-Mockups))**
 
 5. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 ---
