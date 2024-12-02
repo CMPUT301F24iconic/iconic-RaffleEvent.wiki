@@ -109,7 +109,26 @@ Aiden Teal:
 
 Parth Dadhania:
 
-Het Patal:
+Het Patel:
+### Manage entrants side of things for organizers:
+* Added and fixed backend/UI for waiting list, invited list, confirmed list and cancelled list.
+* Added functionality so that organizer can delete any entrant if they wish by clicking on the user name from the lists.
+* Added functionality for organizer to be able to view the enlarged profile photo of the user by clicking on the profile photo of an entrant.
+* Fixed UI/backend for the sampling attendees randomly from the waiting list.
+
+### Admin functionalities:
+* Added UI/backend for admins so that they can browse through all the users in the app and can also delete any user if they want.
+* Added UI/backend for admins so that they can browse through all the facilities in the app and can also delete any facility if the want.
+* Added UI/backend for admins so that they can browse through all the events in the app and can also delete any event if they want.
+* Added UI/backend for admins so that they can browse through all the QR codes in the app and can also delete any QR code if they want.
+* Added UI/backend for admins to be able to view the enlarged profile picture for any user and can also remove the image.
+* Added UI/backend for admins to be able to browse through all the event posters and can also remove the poster if they want.
+
+### UI updates:
+* Updated the sidebar drawer to add the admin control panel which would only be visible if the user is admin.
+* Added the profile photo for a user in the sidebar drawer which leads to profile management for user.
+* Minor UI fixes all over the app.
+* Added app logo.
 
 Manh Duong Hoang:
 * Implemented "Save" button visibility depending on changes in Notification Settings page
