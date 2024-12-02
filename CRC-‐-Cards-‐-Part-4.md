@@ -283,7 +283,22 @@
 | Handles errors by displaying an error message if the user name is empty or if the account creation fails.                     |                           |
 | Manages the destruction of the activity and releases resources as needed.                                                     |                                    |
 
-
+## ProfileActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages the user's profile, including viewing, editing, and uploading profile information.                                    | User            |
+| Initializes and sets up the profile UI elements for viewing and editing user data.                                           |   UserController  |
+| Handles the uploading and removal of profile images.                                                                          | AvatarGenerator    |
+| Validates profile changes and displays the save button when changes are detected.                                             |                            |
+| Allows the user to select an image from the gallery and handles the result.                                                  |                             |
+| Ensures that the profile data is saved or discarded with proper user feedback and navigation.                                 |       |
+| Validates email format and ensures all inputs are properly formatted.                                                         |               |
+| Handles back navigation and alerts the user if there are unsaved changes.                                                     |                        |
+| Saves profile data to the database and updates the UI with the new data.                                                      |                      |
+| Generates and displays an avatar for the user if no profile image is available.                                               |                     |
+| Loads and updates the user's profile data from the UserController.                                                             |                      |
+| Retrieves the user's unique ID for use in profile management.                                                                  |                    |
+| Cleans up any resources when the activity is destroyed.                                                                       |                                    |
 
 
 
