@@ -478,10 +478,41 @@
 ## FirestoreListenerService
 | **Responsibilities**                                                                                                         | **Collaborators**                  |
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| Listens for updates in the Firestore "Notification" collection and generates system notifications based on changes.           | FirebaseFirestore,    |
+| Listens for updates in the Firestore "Notification" collection and generates system notifications based on changes.           | FirebaseFirestore    |
 | Creates a notification channel for app notifications if the SDK version is 26 or higher.                                      | Notification  |
 | Generates system notifications for the device based on notification data from Firestore.                                      | |
 | Handles the lifecycle of a listener that listens for updates and changes in the Firestore "Notification" collection.          |             |
 | Retrieves the unique device ID to associate with the user for personalized notifications.                                    |                    |
 | Cleans up and removes the Firestore listener when the service is destroyed.                                                   |                |
 | Displays notifications on the device using NotificationManager when new notifications are received.                          |           |
+
+# QRCode
+
+## QRCodeData
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Represents data for a QR code used in the raffle event.                                                                     | Firestore                          |
+| Provides methods to get and set the unique ID, name, and URL of the QR code.                                                 |                                    |
+| Compares two QRCodeData objects to check if they are equal based on their fields.                                             |                                    |
+| Generates a hash code for the QRCodeData object, using its fields.                                                           |                                    |
+| Allows Firestore serialization for storing QR code data.                                                                    |                                    |
+
+## QRCodeController
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages QR code data related to events in Firestore.                                                                           | QRCodeData                        |
+| Retrieves all QR code data from the "Event" collection in Firestore.                                                          | FirebaseFirestore                  |
+| Handles Firestore callbacks for fetching QR code data and deleting QR code from events.                                        | GetQRCodeDataCallback              |
+| Deletes QR code data from a specified event document in Firestore.                                                             | FirestoreUpdateCallback            |
+| Provides callback interfaces for handling successful and error responses for QR code data retrieval and deletion operations.   |                                    |
+
+## QRCodeGalleryActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a gallery of QR codes in a RecyclerView.                                                                              | QRCodeController                   |
+| Fetches QR code data from Firestore and updates the UI accordingly.                                                           | QRCodeGalleryAdapter               |
+| Handles item clicks on QR codes and shows a confirmation dialog for deletion.                                                 | QRCodeData                         |
+| Manages navigation for footer buttons (Home, QR Scanner, Profile).                                                             | EventListActivity, QRScannerActivity, ProfileActivity |
+| Initializes and sets up the RecyclerView with the `QRCodeGalleryAdapter`.                                                     |                        |
+| Handles errors and shows toast messages for failures in fetching or deleting QR code data.                                   |                              |
+| Refreshes the QR code list after successful deletion of a QR code.                                                           |                                    |
