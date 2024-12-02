@@ -26,9 +26,9 @@
 ## AdminEventActivity
 | **Responsibilities**                                                                                                                                                            | **Collaborators**         |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
-| Displays a list of events fetched from Firebase.                                                                                                                                   | **FirebaseOrganizer**: Fetches and deletes events from Firebase. |
-| Allows the admin to delete events after confirming the action through a dialog.                                                                                                  | **Event**: Represents the event to be deleted. |
-| Handles the interaction with the ListView to show event titles and respond to item clicks.                                                                                         | **ArrayAdapter**: Binds event titles to the ListView. |
-| Manages the creation and display of a confirmation dialog when attempting to delete an event.                                                                                      | **AlertDialog**: Displays the confirmation dialog. |
-| Notifies the user of successful or failed actions (fetching or deleting events) via Toast messages.                                                                                | **Toast**: Displays success or error messages. |
+| Displays a list of events fetched from Firebase.                                                                                                                                   | FirebaseOrganizer|
+| Allows the admin to delete events after confirming the action through a dialog.                                                                                                  | Event |
+| Handles the interaction with the ListView to show event titles and respond to item clicks.                                                                                         | ArrayAdapter|
+| Manages the creation and display of a confirmation dialog when attempting to delete an event.                                                                                      | AlertDialog |
+| Notifies the user of successful or failed actions (fetching or deleting events) via Toast messages.                                                                                | Toast |
 | Fetches the updated list of events after a deletion operation.                                                                                                                  |                           |
