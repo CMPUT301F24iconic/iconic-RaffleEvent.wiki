@@ -269,3 +269,26 @@
 | Handles user profile item clicks and shows a confirmation dialog for profile deletion.                                        |                   |
 | Manages refreshing the user profile list after a successful profile deletion.                                                 |                   |
 | Provides error handling and shows toast messages for loading and deletion errors.                                             |                               |
+
+## NewUserActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Provides a user interface for creating a new user and entering their name.                                                   | UserController,                |
+| Initializes views and controllers for user interaction.                                                                       | UserControllerViewModel            |
+| Handles user input, validates the name, and creates a new user in the system.                                                  | User                   |
+| Manages the event listener for the "Join App" button click and triggers user creation.                                        | UserController                     |
+| Displays toast messages for success or error during account creation.                                                         |                             |
+| Navigates to the Event List screen after successful account creation.                                                         |                             |
+| Retrieves the device's unique ID for use as the user ID.                                                                      |                    |
+| Handles errors by displaying an error message if the user name is empty or if the account creation fails.                     |                           |
+| Manages the destruction of the activity and releases resources as needed.                                                     |                                    |
+
+
+
+
+
+
+
+
+
+
