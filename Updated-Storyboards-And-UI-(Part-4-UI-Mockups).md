@@ -1,5 +1,5 @@
 ## User/Entrant/Admin Story Sequences
-![image](https://github.com/user-attachments/assets/016c984b-8ae2-498a-a47d-eb0a93fa5f41)
+![image](https://github.com/user-attachments/assets/47ac279e-f9dc-4a5d-b25d-8e70a3abf715)
 ![image](https://github.com/user-attachments/assets/d6213d0b-5582-4415-b6fc-660945187488)
 ![image](https://github.com/user-attachments/assets/c71601e4-957a-4115-9fe0-048d576da02b)
 ![image](https://github.com/user-attachments/assets/a9cd44b8-caac-4274-82ec-8da13d661f2b)
