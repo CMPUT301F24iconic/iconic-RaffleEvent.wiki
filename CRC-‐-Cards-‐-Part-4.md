@@ -250,11 +250,11 @@
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | Displays a list of all users in the app using a RecyclerView.                                                                 | UserAdapter    |
 | Provides options to manage user profiles, such as viewing details and deleting profile images.                               | User                              |
-| Handles navigation to other activities like the Event List, QR Scanner, and Profile activities.                             | EventListActivity, QRScannerActivity, ProfileActivity |
+| Handles navigation to other activities like the Event List, QR Scanner, and Profile activities.                             | EventListActivity  |
 | Initializes the `UserController` and loads the list of users.                                                                 | UserController                    |
 | Updates the UI with the list of users fetched through the `UserController`.                                                  |      AvatarGenerator                               |
-| Handles user interactions like profile image clicks and item clicks in the RecyclerView.                                      |                                    |
-| Provides error handling for user data loading.                                                                                |             |
+| Handles user interactions like profile image clicks and item clicks in the RecyclerView.                                      |         QRScannerActivity                           |
+| Provides error handling for user data loading.                                                                                |    ProfileActivity         |
 | Refreshes the user list by clearing and reloading the data.                                                                   |                       |
 | Manages user profile image dialog, including displaying and deleting the profile image.                                       |            |
 | Navigates to appropriate activities based on button clicks.                                                                  |                                    |
