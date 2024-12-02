@@ -75,3 +75,16 @@
 | Provides methods to handle user invitations for event registration (accept/decline).                                                                                                    |                    |
 | Retrieves the unique user ID for the device to help with user-specific interactions.                                                                                                    |                  |
 | Facilitates navigation actions, including the ability to handle notifications and possibly open new activities (e.g., NotificationsActivity).                                             |     |
+
+## EventDetailsForAdminActivity
+| **Responsibilities**                                                                                                                                                                            | **Collaborators**                    |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|
+| Displays event details and manages UI updates for an event that requires administrative functionality, such as deleting an event or a poster.                                                     | EventController                      |
+| Manages the logic for displaying event information, allowing admins to interact with and modify event data.                                                                                     | UserController                       |
+| Handles admin-specific actions such as deleting an event or poster.                                                                                                                               | FirebaseOrganizer                    |
+| Loads and manages user profile data, enabling the update of UI elements once the user data is successfully fetched.                                                                               | GeoPoint                             |
+| Ensures that both the event and user data are loaded before updating the UI with event details.                                                                                                  | Event               |
+| Provides methods to confirm deletion of event data and handle related UI changes.                                                                                                                | UserControllerViewModel      |
+| Initializes and retrieves the UserController instance to manage user interactions, ensuring admin access to data and actions.                                                                     |      User                 |
+| Retrieves the unique user ID for the device to associate with actions or data updates for the admin user.                                                                                        |                                     |
+| Fetches organizer details to display who is hosting the event.                                                                                                                                  |                              |
