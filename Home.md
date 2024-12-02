@@ -51,7 +51,7 @@
 
 - Updated Storyboard sequences and UI mockups were created using draw.io and can be found here: https://app.diagrams.net/#G1t7RzIW3cuXj60c0TE_wbFng7v7LtH8Mv#%7B%22pageId%22%3A%22ZQ3D8C8iw5FceapKMBue%22%7D
 
-- Updated UI Mockups and Storyboard, as well as CRC cards, can be found in the [Project Part 2 Deliverables section](#part-4-deliverables).
+- Updated UI Mockups and Storyboard, as well as CRC cards, can be found in the [Project Part 4 Deliverables section](#part-4-deliverables).
 
 - We use Uizard platform to design the UI mockup and storyboards for part 2:
 
