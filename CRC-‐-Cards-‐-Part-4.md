@@ -474,3 +474,14 @@
 | Handles sending notifications asynchronously and provides success/error feedback.                                            |     |
 | Dismisses the dialog once all notifications are sent or if an error occurs.                                                  |                         |
 | Updates the UI with a toast message upon completion of notification sending.                                                  |                              |
+
+## FirestoreListenerService
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Listens for updates in the Firestore "Notification" collection and generates system notifications based on changes.           | FirebaseFirestore,    |
+| Creates a notification channel for app notifications if the SDK version is 26 or higher.                                      | Notification  |
+| Generates system notifications for the device based on notification data from Firestore.                                      | |
+| Handles the lifecycle of a listener that listens for updates and changes in the Firestore "Notification" collection.          |             |
+| Retrieves the unique device ID to associate with the user for personalized notifications.                                    |                    |
+| Cleans up and removes the Firestore listener when the service is destroyed.                                                   |                |
+| Displays notifications on the device using NotificationManager when new notifications are received.                          |           |
