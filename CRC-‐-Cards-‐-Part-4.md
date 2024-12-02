@@ -441,3 +441,14 @@
 | Inflates a custom layout for each notification item in the ListView.                                                           |                           |
 | Displays the notification message in the `TextView` of the list item.                                                          |                           |
 | Manages the creation and recycling of views for displaying notifications.                                                     |       |
+
+## NotificationsActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of notifications for the user.                                                                                 | NotificationController             |
+| Initializes views like buttons, ListView, and navigation components.                                                           | UserController, UserControllerViewModel |
+| Sets up listeners for buttons to handle navigation and actions.                                                                |  User                         |
+| Fetches notifications from the NotificationController and updates the UI.                                                      | NotificationAdapter                |
+| Manages the navigation between different parts of the app (home, profile, QR, settings).                                      | NotificationSettingsActivity, EventListActivity, QRScannerActivity, ProfileActivity |
+| Initializes the user controller and fetches user profile information from Firebase.                                           |                               |
+| Handles back button and other footer buttons' click events.                                                                    |                                  |
