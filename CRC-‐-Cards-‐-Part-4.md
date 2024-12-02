@@ -663,11 +663,11 @@
 ## AdminHubActivity
 | **Responsibilities**                                                                                                         | **Collaborators**                  |  
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
-| Provides access to various administrative functionalities such as managing users, events, QR codes, and facilities.           | UserListActivity, EventListForAdminActivity, QRCodeGalleryActivity, FacilityListForAdminActivity, RoleSelectionActivity | 
-| Displays buttons for managing different aspects of the application (users, events, QR codes, facilities).                   |                                | 
-| Navigates to appropriate activities for managing users, events, QR codes, and facilities.                                    |                                | 
-| Allows navigation back to the role selection screen.                                                                          |             | 
-| Ensures that only authenticated users can access administrative functionalities (though password check is commented out).    |                                | 
+| Provides access to various administrative functionalities such as managing users, events, QR codes, and facilities.           | UserListActivity  | 
+| Displays buttons for managing different aspects of the application (users, events, QR codes, facilities).                   |     RoleSelectionActivity                           | 
+| Navigates to appropriate activities for managing users, events, QR codes, and facilities.                                    |        FacilityListForAdminActivity                        | 
+| Allows navigation back to the role selection screen.                                                                          |   QRCodeGalleryActivity          | 
+| Ensures that only authenticated users can access administrative functionalities (though password check is commented out).    |       EventListForAdminActivity                         | 
 | Initializes UI elements and sets up listeners for the buttons in the admin hub.                                                |                                | 
 
 
