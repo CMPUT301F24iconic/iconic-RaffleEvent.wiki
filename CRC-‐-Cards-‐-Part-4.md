@@ -516,3 +516,28 @@
 | Initializes and sets up the RecyclerView with the `QRCodeGalleryAdapter`.                                                     |                        |
 | Handles errors and shows toast messages for failures in fetching or deleting QR code data.                                   |                              |
 | Refreshes the QR code list after successful deletion of a QR code.                                                           |                                    |
+
+## QRCodeGalleryAdapter
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of QR codes in a RecyclerView.                                                                                | QRCodeData                         |
+| Loads and binds QR code images and event names into the RecyclerView items.                                                   | QRCodeViewHolder            |
+| Handles item clicks and triggers the associated click listener.                                                                | QRCodeClickListener                |
+| Updates the QR code list dynamically when new data is available.                                                               |                        |
+| Manages the binding of QR code data to UI components (e.g., image view and text view).                                        |                                    |
+| Provides a method for updating the displayed QR code list.                                                                     |                                    |
+
+## QRScannerActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Scans QR codes using the device's camera and processes the QR code data.                                                      | EventController  |
+| Initializes the barcode scanner and camera source for QR code detection.                                                      |  BarcodeDetector      |
+| Toggles the flashlight on or off for scanning in low-light conditions.                                                        | Camera                             |
+| Displays QR code data in a text view and processes the scanned data to trigger event-related actions.                        | QRCodeData    |
+| Requests camera and location permissions, and handles the permissions result.                                                 | SurfaceView          |
+| Redirects the user to the event details page upon scanning a QR code.                                                         | EventDetailsActivity               |
+| Handles the scanning wave animation during QR code scanning.                                                                  | ScanningWave                       |
+| Displays error dialogs and handles issues related to QR code scanning or missing QR code.                                    |    CameraSource               |
+| Initializes the camera preview and barcode processor for real-time scanning.                                                  |          |
+| Retrieves and processes the user's unique Android device ID.                                                                  |      |
+| Releases resources associated with camera and barcode detection when the activity is destroyed.                               |      |
