@@ -1,11 +1,13 @@
-# User
+# Model
 
-## User
-| **Responsibilities**                                                                                | **Collaborators**       |
-|------------------------------------------------------------------------------------------------------|-------------------------|
-| Keep a name | |
-| Keep a email | |
-| Keep a phone number (optional) | |
-| Keep a profile photo | |
-| Keep the unique device information | |
-### Note: A User is the parent class that holds basic information. Entrant, Organizer, and Admin extend user to hold special roles, along with extra information pertaining to each class
+## Event
+| **Responsibilities**                                                                                                                                         | **Collaborators**        |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
+| Represents an event within the raffle system, storing event details such as title, description, location, date, time, and attendee lists                      | None                     |
+| Handles operations related to attendees, such as adding to or removing from waiting, registered, declined, or invited lists                                   | None                     |
+| Manages event properties such as geolocation requirements, maximum attendees, and waiting list limits                                                         | None                     |
+| Generates and retrieves event-related QR code and its URL                                                                                                     | None                     |
+| Tracks the organizer and facility IDs associated with the event                                                                                               | None                     |
+| Stores and retrieves locations where entrants joined the waiting list                                                                                        | None                     |
+| Initializes default values for key attributes like waiting list, registered attendees, and maximum attendees                                                  | None                     |
+| Provides utility methods to check limits on attendees and waiting lists                                                                                       | None                     |
