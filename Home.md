@@ -8,7 +8,6 @@
 | Parth Dadhania      | pdadhani| PrthD|
 | Het Patel    | hetbhara| HetP1742431|
 | Zhiyuan Li   | zhiyua15| ZHIYUA15|
-| Rana Thind      | ranasunj   | sunjogthind|
 
 ---
 
