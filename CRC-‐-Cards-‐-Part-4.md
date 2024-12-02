@@ -464,3 +464,13 @@
 | Ensures that the save button is visible when changes to notification preferences are made.                                    |                                |
 | Manages navigation to other activities such as `NotificationsActivity`.                                                        |                                  |
 | Checks for notification permission (POST_NOTIFICATIONS) when enabling notifications.                                          |        |
+
+## NotificationUtils
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a dialog for the organizer to compose and send a custom notification to users.                                       | Event                       |
+| Validates the notification message to ensure it is not empty before sending.                                                  | User  |
+| Sends a notification to a list of users with a message and event details.                                                     | NotificationController             |
+| Handles sending notifications asynchronously and provides success/error feedback.                                            |     |
+| Dismisses the dialog once all notifications are sent or if an error occurs.                                                  |                         |
+| Updates the UI with a toast message upon completion of notification sending.                                                  |                              |
