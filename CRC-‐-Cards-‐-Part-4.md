@@ -185,3 +185,19 @@
 | Sends notifications to selected and non-selected users.                                                                      | Notification  |
 | Updates event-related lists in Firestore based on user selections.                                                           | Firestore          |
 | Handles errors and displays toast messages when user data fails to load.                                                      |                               |
+
+# User
+
+## User
+
+| **Responsibilities**                                                                                                       | **Collaborators**                        |
+|---------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| Represents a user in the system with attributes such as user ID, name, email, and roles.                                    | FirebaseAttendee                  |
+| Manages the list of events the user is waiting for or registered for.                                                        | Event                                    |
+| Handles user preferences for notifications, including win and lose notifications.                                            |     UserAdapter                                      |
+| Manages user details such as username, phone number, profile image URL, and location permission.                             |                              |
+| Handles adding and removing roles (e.g., "entrant", "admin") for the user.                                                    |                                          |
+| Sets and retrieves user-related data, including facility ID and notification preferences.                                  |                                          |
+| Manages adding event IDs to the user's waiting list and registered events.                                                   |                                          |
+| Provides methods to enable/disable notifications and set preferences for specific event notifications.                      |                                          |
+| Checks the user's "admin" role status.                                                                                       |                                          |
