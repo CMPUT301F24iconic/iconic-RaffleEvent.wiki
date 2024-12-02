@@ -60,3 +60,18 @@
 | Updates the view for each event item in the list, providing event details and potentially an icon for management if the user is the event organizer.                                       |                        |
 | Handles the visual representation of each event item, including title, date, and image in the `ListView`.                                                                                |                  |
 | Provides a customizable view for each item in the list, based on the event properties.                                                                                                   |                       |
+
+## EventDetailsActivity
+| **Responsibilities**                                                                                                                                                                    | **Collaborators**                |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| Displays the details of a specific event, allowing users to view event information, join/leave waiting lists, and access event location.                                                  | EventController                  |
+| Manages user interactions and dynamically updates UI based on whether the user is an event organizer or participant.                                                                   | UserController                   |
+| Handles geolocation services to retrieve the user's location and allow them to join the waiting list for events.                                                                         | FusedLocationProviderClient      |
+| Retrieves and loads event details, including the organizer's information, and updates the UI with the relevant data.                                                                     | Event                      |
+| Manages the logic for joining or leaving the event waiting list, and handling invitations for event registration.                                                                       | User                             |
+| Initializes and manages asynchronous checks to ensure user, event, and organizer data are loaded before updating the UI.                                                                  |  UserControllerViewModel                       |
+| Provides a dialog for the user to grant geolocation permissions before joining the waiting list.                                                                                         |  Intent (NotificationsActivity, etc.)                         |
+| Loads and manages user profile data, enabling the waiting list buttons and event-specific UI updates.                                                                                   |   GeoPoint        |
+| Provides methods to handle user invitations for event registration (accept/decline).                                                                                                    |                    |
+| Retrieves the unique user ID for the device to help with user-specific interactions.                                                                                                    |                  |
+| Facilitates navigation actions, including the ability to handle notifications and possibly open new activities (e.g., NotificationsActivity).                                             |     |
