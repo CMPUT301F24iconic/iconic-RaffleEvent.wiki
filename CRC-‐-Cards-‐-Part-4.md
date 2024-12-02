@@ -610,7 +610,7 @@
 
 # Firebase
 
-## FirebaseAttendee | **Responsibilities**                                                                                                         | **Collaborators**                  |
+## FirebaseAttendee | **Responsibilities**                                                          | **Collaborators**                  |
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | Manages user profiles, events, event registration, waiting lists, notifications, and event media.                            | FirebaseFirestore, FirebaseStorage, FirebaseMessaging |
 | Updates, fetches, and deletes user profiles and their associated data from Firebase.                                          | UserController               |
