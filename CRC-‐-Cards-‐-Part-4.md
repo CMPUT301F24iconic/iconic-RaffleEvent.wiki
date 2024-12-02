@@ -49,3 +49,14 @@
 | Validates the user input fields and shows error messages if necessary.                                                                                                       |  |
 | Generates a QR code for the event and uploads it to the database after saving the event details.                                                                              |  |
 | Provides navigation and event saving actions through buttons such as "Save Event" and "Upload Poster".                                                                      |  |
+
+## EventAdapter
+| **Responsibilities**                                                                                                                                                                    | **Collaborators**                |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| Constructs and manages the list of `Event` objects to be displayed in a `ListView`.                                                                                                      |     Event                |
+| Inflates the event item layout and binds data such as the event image, title, and date to the respective views in each list item.                                                         |                      |
+| Determines if the current user is the organizer of an event and shows or hides the "manage event" icon accordingly.                                                                       |                            |
+| Displays the event's image with a placeholder image if the event image is not available.                                                                                                  |                        |
+| Updates the view for each event item in the list, providing event details and potentially an icon for management if the user is the event organizer.                                       |                        |
+| Handles the visual representation of each event item, including title, date, and image in the `ListView`.                                                                                |                  |
+| Provides a customizable view for each item in the list, based on the event properties.                                                                                                   |                       |
