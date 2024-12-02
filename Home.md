@@ -44,6 +44,8 @@
 3. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-%E2%80%90-Part-4)**
 ---
 ## Notes
+- Updated Storyboard sequences and UI mockups for part 4 were updated and can be found here (as well as in the wiki): https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/storyboards/part_4_storyboard/uimockup.drawio.png (or the drawio file: https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/storyboards/part_4_storyboard/uimockup.drawio)
+
 - Updated Storyboard sequences and UI mockups were created using draw.io and can be found here: https://app.diagrams.net/#G1t7RzIW3cuXj60c0TE_wbFng7v7LtH8Mv#%7B%22pageId%22%3A%22ZQ3D8C8iw5FceapKMBue%22%7D
 
 - Updated UI Mockups and Storyboard, as well as CRC cards, can be found in the [Project Part 2 Deliverables section](#part-2-deliverables).
