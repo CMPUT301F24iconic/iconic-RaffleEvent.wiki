@@ -541,3 +541,26 @@
 | Initializes the camera preview and barcode processor for real-time scanning.                                                  |          |
 | Retrieves and processes the user's unique Android device ID.                                                                  |      |
 | Releases resources associated with camera and barcode detection when the activity is destroyed.                               |      |
+
+## AdminQRCodeActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of QR codes fetched from Firebase for administrators to manage.                                               | FirebaseOrganizer    |
+| Fetches QR codes from Firebase and populates the ListView with QR code names.                                                 |   QRCodeData  |
+| Sets up a click listener on each item in the ListView to allow for QR code deletion.                                           |                             |
+| Shows a confirmation dialog when an administrator attempts to delete a QR code.                                               |                        |
+| Deletes the selected QR code from Firebase and refreshes the list upon success.                                                |                 |
+| Handles errors by displaying toast messages when QR codes cannot be loaded or deleted.                                        |                              |
+| Initializes the QR code list and sets the ListView with a custom adapter for displaying QR code names.                      |  |
+
+## DisplayQRCodeActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Initializes the activity layout and sets up click listeners for user interactions.                                            | EventController  |
+| Creates a new event and saves it to Firebase when the "Create Event" button is clicked.                                         | Event             |
+| Displays a QR code for the event when the "Show QR Code" button is clicked.                                                   |       User            |
+| Loads the user profile information from Firebase when the activity is initialized.                                            | UserController               |
+| Initializes the user controller with the user's device ID.                                                                     | UserControllerViewModel     |
+| Handles errors by printing messages when user data cannot be fetched.                                                          |                         |
+| Fetches and displays user information by using a callback to handle the response.                                             |   |
+| Retrieves the user's device ID from settings for controller initialization.                                                   |                           |
