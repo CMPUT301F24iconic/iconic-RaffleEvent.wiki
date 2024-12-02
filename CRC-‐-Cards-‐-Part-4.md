@@ -446,9 +446,9 @@
 | **Responsibilities**                                                                                                         | **Collaborators**                  |
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | Displays a list of notifications for the user.                                                                                 | NotificationController             |
-| Initializes views like buttons, ListView, and navigation components.                                                           | UserController, UserControllerViewModel |
+| Initializes views like buttons, ListView, and navigation components.                                                           | UserController |
 | Sets up listeners for buttons to handle navigation and actions.                                                                |  User                         |
 | Fetches notifications from the NotificationController and updates the UI.                                                      | NotificationAdapter                |
 | Manages the navigation between different parts of the app (home, profile, QR, settings).                                      | NotificationSettingsActivity, EventListActivity, QRScannerActivity, ProfileActivity |
-| Initializes the user controller and fetches user profile information from Firebase.                                           |                               |
+| Initializes the user controller and fetches user profile information from Firebase.                                           |     UserControllerViewModel                          |
 | Handles back button and other footer buttons' click events.                                                                    |                                  |
