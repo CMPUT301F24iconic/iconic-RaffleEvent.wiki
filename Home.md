@@ -42,6 +42,10 @@
 2. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-4)**
 
 3. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-%E2%80%90-Part-4)**
+
+4. **[UI Mockup and Storyboard](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-3-UI-Mockups))**
+
+5. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 ---
 ## Notes
 - Updated Storyboard sequences and UI mockups for part 4 were updated and can be found here (as well as in the wiki): https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/storyboards/part_4_storyboard/uimockup.drawio.png (or the drawio file: https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/blob/main/docs/images/storyboards/part_4_storyboard/uimockup.drawio)
