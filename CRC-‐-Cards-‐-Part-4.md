@@ -682,7 +682,8 @@
 | Displays a fallback avatar or default profile photo if the user has no profile image.                                         | AvatarGenerator             | 
 | Displays an error message in case of failure to fetch user data or facility information.                                      |                              | 
 
-## AvatarGenerator | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+## AvatarGenerator
+| **Responsibilities**                                                                                                         | **Collaborators**                  | 
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
 | Generates a circular avatar image using the user's initials.                                                                  | Bitmap, Canvas, Paint              | 
 | Draws a colored circle and the user's initials inside it based on the provided name.                                           |                                    | 
