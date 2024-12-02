@@ -361,3 +361,26 @@
 | Deletes a facility from the system.                                                                                           |                                    |
 | Manages Firebase interactions through the `firebaseOrganizer` object.                                                       |                                    |
 
+
+## AdminFacilityActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of facilities in a `ListView` for the admin to manage.                                                        | FirebaseOrganizer                 |
+| Loads the list of facilities from Firebase and updates the UI.                                                                | Facility                          |
+| Shows a confirmation dialog for the admin to delete a facility.                                                                |                 |
+| Deletes the selected facility from Firebase and refreshes the list of facilities.                                             |                                    |
+| Handles errors during facility deletion and provides feedback via toast messages.                                            |                                    |
+| Provides an interface for administrators to view and manage facilities, including the ability to delete them.                 |                                    |
+
+## CreateFacilityActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a form for creating or updating a facility.                                                                          | FacilityController |
+| Saves a new facility to the database or updates an existing one.                                                              | UserController           |
+| Validates input fields and displays error messages if validation fails.                                                       | Facility                    |
+| Loads the current user's profile information from the database.                                                               |      CreateEventActivity                |
+| Navigates to different activities based on the user's actions (e.g., creating an event, viewing event list).                  |   |
+| Handles navigation actions through a top and bottom navigation bar.                                                           |                 |
+| Prefills the form with existing facility details if updating an existing facility.                                            |                           |
+| Handles errors during facility creation and updates, displaying relevant messages to the user.                                |                              |
+| Initializes the controllers and sets up listeners for the save button and navigation buttons.                                 |  |
