@@ -201,3 +201,20 @@
 | Manages adding event IDs to the user's waiting list and registered events.                                                   |                                          |
 | Provides methods to enable/disable notifications and set preferences for specific event notifications.                      |                                          |
 | Checks the user's "admin" role status.                                                                                       |                                          |
+
+## UserController
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages user-related functionalities such as adding a user, updating profiles, uploading/removing profile images, etc.        | FirebaseAttendee, FirebaseFirestore, FirebaseStorage, StorageReference |
+| Adds a new user to Firebase Firestore.                                                                                        | Firestore                           |
+| Updates the profile information of an existing user.                                                                          |    User                        |
+| Uploads the user's profile image to Firebase Storage.                                                                         | FirebaseStorage  |
+| Removes the user's profile image from Firebase Storage.                                                                       |   StorageReference |
+| Sets the notification preferences for a user (win/lose notifications).                                                        |                     |
+| Fetches user data from Firebase Firestore.                                                                                    |                          |
+| Retrieves the user's current location using FusedLocationProviderClient.                                                     | FusedLocationProviderClient        |
+| Fetches the list of all users from Firebase Firestore.                                                                        |                          |
+| Deletes a user from Firebase Firestore.                                                                                       |                            |
+| Updates the user's data in Firestore.                                                                                         |                           |
+| Retrieves the MIME type of a file based on its URI.                                                                           |                                    |
+| Provides callback interfaces for various user-related operations (e.g., user creation, profile update, etc.).                  |                                    |
