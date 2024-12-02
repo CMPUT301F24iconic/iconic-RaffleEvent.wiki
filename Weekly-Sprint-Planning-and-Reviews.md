@@ -108,6 +108,22 @@ Zhiyuan:
 Aiden Teal:
 
 Parth Dadhania:
+### UI updates:
+* Major UI fixes across the app. Added back button and functionality in the navbar on every page.
+* UI enhancements for manage event page for organizers.
+* Reloading fix for event list.
+
+### Organizer side of functionalities:
+* Updated waiting list functionalities such as sampling of attendees and management of lists backend.
+* Add functionality for setting waiting list limit.
+* Implemented checks to prevent users from accepting invitations or registering once the maxAttendees limit has been reached.
+* Fixed Firebase update errors related to facilities.
+* Corrected redirection logic after creating a facility.
+* Minor error fixes across the app.
+
+### Admin functionalities:
+* Updated delete facility and associated events (posters + QRCodes) functionality for admin.
+* Minor fixes in logic and backend in the admin functionality.
 
 Het Patel:
 ### Manage entrants side of things for organizers:
