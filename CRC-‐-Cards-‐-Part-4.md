@@ -632,7 +632,18 @@
 | Defines callback interfaces for various operations to provide success or error results.                                    |  User|
 | Manages the Firestore database instance and initializes it for various operations.                                          |       ImageData, QRCodeData            |
 
+# Miscellaneous
 
+## MainActivity | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
+| Initializes the user controller and sets up the app for user interaction.                                                    | UserControllerViewModel            | 
+| Checks if the user exists and navigates to the appropriate screen based on their role.                                        | UserController                    | 
+| Redirects new users to the registration screen and existing users to the event list.                                          | NewUserActivity | 
+| Handles initialization errors and displays appropriate error messages.                                                       |       EventListActivity                         | 
+| Manages navigation to other activities, such as the event list or registration.                                               | FirestoreListenerService           | 
+| Fetches user information asynchronously and decides the next step based on whether the user exists or not.                  | User                             | 
+| Displays toast messages for errors or important information.                                                                  |                            | 
+| Cleans up resources when the activity is destroyed.                                                                            |                                |
 
 
 
