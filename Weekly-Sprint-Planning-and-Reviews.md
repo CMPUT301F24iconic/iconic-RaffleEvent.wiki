@@ -111,7 +111,6 @@ User Stories Completed:
 ### UI updates:
 * Major UI fixes across the app. Added back button and functionality in the navbar on every page.
 * UI enhancements for manage event page for organizers.
-* Reloading fix for event list.
 
 ### Organizer side of functionalities:
 * Updated waiting list functionalities such as sampling of attendees and management of lists backend.
