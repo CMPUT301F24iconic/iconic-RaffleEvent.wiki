@@ -433,3 +433,11 @@
 |                                                                                                                             | GetNotificationsCallback           |
 | Handles callbacks for sending, fetching, and updating notifications.                                                         | MarkNotificationAsReadCallback     |
 | Defines callback interfaces for various notification operations (send, fetch, mark as read).                                 |                                    |
+
+## NotificationAdapter
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Binds a list of notifications to a ListView and displays each notification in a custom layout.                                 | Notification                       |
+| Inflates a custom layout for each notification item in the ListView.                                                           |                           |
+| Displays the notification message in the `TextView` of the list item.                                                          |                           |
+| Manages the creation and recycling of views for displaying notifications.                                                     |       |
