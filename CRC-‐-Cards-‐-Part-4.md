@@ -218,3 +218,21 @@
 | Updates the user's data in Firestore.                                                                                         |                           |
 | Retrieves the MIME type of a file based on its URI.                                                                           |                                    |
 | Provides callback interfaces for various user-related operations (e.g., user creation, profile update, etc.).                  |                                    |
+
+## OnUserRetrievedListener
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Defines a callback method to notify when a user has been successfully retrieved.                                              | User                              |
+| Provides the behavior for handling the retrieved user in implementing classes.                                                |                                    |
+| Notifies the implementing class with the retrieved user object, or null if no user is found.                                 |                                    |
+
+## UserAdapter
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of User objects in a RecyclerView.                                                                             | User                              |
+| Binds data to individual list items and manages click actions for user details and profile image.                             |    UserViewHolder                         |
+| Handles adding users to the list and refreshing the RecyclerView.                                                              | AvatarGenerator                    |
+| Provides an interface for item click and profile image click listeners.                                                        |                      |
+| Clears the user list and notifies the adapter of changes.                                                                      |                                    |
+| Initializes and manages the ViewHolder pattern for efficient memory usage.                                                     |                                    |
+| Handles user profile image loading with Glide or generates a default avatar when no image is available.                       |                                    |
