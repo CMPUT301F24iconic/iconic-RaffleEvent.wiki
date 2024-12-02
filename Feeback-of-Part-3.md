@@ -2,7 +2,7 @@
 
 ### Team Name: 
 Team-Iconic  
-**Members:** Aiden, Het, Manh, Parth, Zhiyuan  
+**Members:** Aiden, Het, Manh Duong, Parth, Zhiyuan  
 
 ## Feedback to Students
 
