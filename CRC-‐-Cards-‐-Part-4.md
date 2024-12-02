@@ -236,3 +236,11 @@
 | Clears the user list and notifies the adapter of changes.                                                                      |                                    |
 | Initializes and manages the ViewHolder pattern for efficient memory usage.                                                     |                                    |
 | Handles user profile image loading with Glide or generates a default avatar when no image is available.                       |                                    |
+
+## UserControllerViewModel
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages the lifecycle of the `UserController` to retain it across configuration changes.                                      | UserController                     |
+| Initializes the `UserController` if it has not been created yet.                                                              |                                    |
+| Provides access to the `UserController` instance for other components.                                                       |                             |
+| Ensures that only one instance of `UserController` is created during the lifecycle.                                           |                                    |
