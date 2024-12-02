@@ -17,7 +17,7 @@
 ### Part 2 Deliverables
 1. **[Product Backlog](https://github.com/orgs/CMPUT301F24iconic/projects/5)**  
    
-2. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards)**  
+2. **[CRC Cards - Part  2](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards)**  
 
 3. **[UI Mockup and Storyboard ‐ User](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/User-Interface-Mockups-and-Storyboard-%E2%80%90-User-(Old-%E2%80%90-Do-not-check))**
 
@@ -32,18 +32,18 @@
 
 2. **[Javadocs](https://cmput301f24iconic.github.io/index.html)**
 
-3. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-3)**
+3. **[UML Diagram - Part 3](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-3)**
 
 4. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 
 ### Part 4 Deliverables
 1. **[Feedback on Part 3](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Feeback-of-Part-3)**
 
-2. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-4)**
+2. **[UML Diagram - Part 4](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-4)**
 
-3. **[CRC Cards](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-%E2%80%90-Part-4)**
+3. **[CRC Cards - Part 4](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/CRC-%E2%80%90-Cards-%E2%80%90-Part-4)**
 
-4. **[UI Mockup and Storyboard](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-4-UI-Mockups))**
+4. **[UI Mockup and Storyboard - Part 4](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-4-UI-Mockups))**
 
 5. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
 ---
