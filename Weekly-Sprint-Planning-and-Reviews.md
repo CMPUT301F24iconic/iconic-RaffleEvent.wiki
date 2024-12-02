@@ -106,6 +106,58 @@ User Stories Completed:
 * Focus on testing key user flows and interactions. Code comments This time, more Javadoc classes for code documentation were generated within the View folder.
 
 ## Aiden Teal:
+## Took in feedback from part 3:
+* Fixed issue with create event breaking due to accidental deletion of some back end code
+# Fixed issue with prompting user for username rather than name
+* Fixed issue with google maps api being expired and causing system to crash
+
+## UI Updates:
+* Edited the main landing page to show a placeholder if user has no events
+* Fixed UI for event details to include more information regarding the event
+* Created dialog allowing organizers to send custom notifications
+* Edited Notification UI to allow for the deletion of events through a button
+* Edited google maps page so map doesn't take up entire screen
+* Added various placeholder messages in case data is not present or not enabled
+
+## Backend:
+# Notifications:
+* Implemented win, lose, general, and cancelled notifications in the application
+* Enabled android notifications to play once the database updates with a new notification for the user
+* Gave users option of disabling general android notifications
+* Allowed organizers to send general notifications to entrants in all waitlists, allowing for custom messages
+* Enabled cancelled notifications so entrants are informed if they have been removed/blacklisted by an organizer
+
+# Joining Waitlist
+* Added checks to ensure user cannot join event after start date of event
+* Ensure user can't join an event if they are blacklisted
+
+# Maps
+* Fixed maps api
+* Created map structure so that users id and name are associated with their location
+* Added marker titles with users name when clicking on marker
+* Implemented backend to remove entrant location from map when they leave an event or are cancelled by organizer
+
+# QRShare
+* Implemented backend allowing an organizer to save a qrcode to their storage and share it to others
+* Implemented ability for organizers to generate a new qr code for their event if the other one was deleted by an admin
+
+## General
+* Added javadoc comments for new activities, and methods
+* Fixed issue with javadocs not generating
+* Generated javadocs and added them to github.io (With help of Zhiyuan Li)
+
+## User Stories Completed: 
+US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)
+US 01.04.02 As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery)
+US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin
+US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
+US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+This is the notification that they "won" the lottery.
+US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
+US 02.07.02 As an organizer I want to send notifications to all selected entrants
+US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
+
+
 
 ## Parth Dadhania:
 ### UI updates:
