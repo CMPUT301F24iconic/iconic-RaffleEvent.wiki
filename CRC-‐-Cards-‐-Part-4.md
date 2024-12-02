@@ -349,4 +349,15 @@
 | Supports serialization for Firestore data storage and retrieval.                                                              |                         |
 | Initializes the facility with required fields: name, location, and creator.                                                  |                              |
 
+## FacilityController
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Handles the business logic for creating, fetching, updating, and deleting facilities.                                         | FirebaseOrganizer                 |
+| Facilitates operations like checking if a user already has a facility, creating or updating a facility, and handling callbacks. | Facility                          |
+| Manages callbacks for facility-related actions such as creation, update, fetch, and deletion.                                 | FacilityCreationCallback, FacilityUpdateCallback |
+| Coordinates communication between the app and Firebase for facility-related operations.                                       | FacilityFetchCallback, FacilityListCallback |
+| Initiates creation of a facility and updates the user's profile with the new facility information.                           | User                               |
+| Retrieves a list of all facilities or a specific facility based on the user ID.                                               |                                    |
+| Deletes a facility from the system.                                                                                           |                                    |
+| Manages Firebase interactions through the `firebaseOrganizer` object.                                                       |                                    |
 
