@@ -422,3 +422,14 @@
 | Allows setting and getting the event title associated with the notification.                                                  |                                    |
 | Defines the notification type (e.g., lottery result, event update).                                                            |                                    |
 | Provides methods to manipulate notification properties such as read status, message, and type.                                |                                    |
+
+## NotificationController
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages notifications for users, including sending, fetching, and marking them as read.                                      | FirebaseAttendee                   |
+| Sends new notifications to the Firebase Firestore database.                                                                  | Notification                       |
+| Retrieves notifications for a specific user from Firebase.                                                                   | FirebaseFirestore                   |
+| Marks a notification as read by updating its status in Firebase.                                                             | SendNotificationCallback,          |
+|                                                                                                                             | GetNotificationsCallback           |
+| Handles callbacks for sending, fetching, and updating notifications.                                                         | MarkNotificationAsReadCallback     |
+| Defines callback interfaces for various notification operations (send, fetch, mark as read).                                 |                                    |
