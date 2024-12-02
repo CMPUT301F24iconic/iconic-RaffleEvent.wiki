@@ -161,3 +161,13 @@
 | Initializes the RecyclerView to display the list of confirmed users, using an adapter.                                        |  UserAdapter          |
 | Provides functionality to refresh the confirmed list and reload data when required.                                           |    AvatarGenerator           |
 | Displays user profile images in a zoomed dialog when clicked.                                                                  |      |
+
+## DeclinedListActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of users who have declined an event invitation.                                                               | FirebaseAttendee    |
+| Fetches event details and declined attendee list from Firebase and updates the UI.                                            | Event     |
+| Manages fetching and displaying the declined list of users in a RecyclerView.                                                  |     User      |
+| Initializes the RecyclerView to display the list of declined users, using an adapter.                                         | UserAdapter          |
+| Handles errors and shows toast messages when unable to fetch user data.                                                       |                               |
+| Loads event details and stores the event object in the activity for reference.                                                | Event                              |
