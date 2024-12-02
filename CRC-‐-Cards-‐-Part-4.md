@@ -162,6 +162,21 @@
 | Provides functionality to refresh the confirmed list and reload data when required.                                           |    AvatarGenerator           |
 | Displays user profile images in a zoomed dialog when clicked.                                                                  |      |
 
+## InvitedListActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of users who have been invited to an event.                                                                  | FirebaseAttendee      |
+| Fetches event details and invited user list from Firebase and updates the UI.                                                 | EventController,              |
+| Manages displaying the list of invited users in a RecyclerView.                                                               |  UserAdapter          |
+| Initializes the RecyclerView to display the list of invited users, using an adapter.                                          |          Event              |
+| Handles item clicks to show user details or profile image dialog.                                                             | User                  |
+| Refreshes the invited list by clearing and reloading the list from Firebase.                                                  |       UserController            |
+| Displays a notification dialog for users to send notifications to the invited list.                                            | NotificationUtils                  |
+| Handles navigation to other activities like event list, profile, and QR scanner.                                              | EventListActivity, ProfileActivity, QRScannerActivity |
+| Fetches user details for each user ID in the invited list and updates the RecyclerView.                                       |  AvatarGenerator  |
+| Loads event details including invited list and capacity, storing the event object for reference.                             |             |
+| Displays profile image for a user in a dialog when clicked.                                                                   |              |
+
 ## DeclinedListActivity
 | **Responsibilities**                                                                                                         | **Collaborators**                  |
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
