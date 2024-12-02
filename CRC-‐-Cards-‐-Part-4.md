@@ -564,3 +564,69 @@
 | Handles errors by printing messages when user data cannot be fetched.                                                          |                         |
 | Fetches and displays user information by using a callback to handle the response.                                             |   |
 | Retrieves the user's device ID from settings for controller initialization.                                                   |                           |
+
+# ImageData
+
+## ImageData
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Stores image data, including an image ID, title, and URL.                                                                     |                                    |
+| Provides methods to get and set the image ID, title, and URL.                                                                 |                                    |
+| Compares two `ImageData` objects for equality based on their attributes.                                                      |                                    |
+| Generates a hash code for `ImageData` objects based on their attributes.                                                      |                                    |
+| Initializes the `ImageData` object with default or specified values.                                                           |                                    |
+| Provides accessors and mutators for the image's ID, title, and URL.                                                           |                                    |
+
+## ImageController
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages interaction with Firestore to retrieve and delete image data.                                                          | FirebaseFirestore                   |
+| Retrieves all images stored in the Firestore database and converts them into `ImageData` objects.                             | ImageData                          |
+| Deletes a specific image from Firestore by its image ID.                                                                       |      DeleteImageCallback                               |
+| Handles success and error callbacks when retrieving or deleting images from Firestore.                                          | ImageListCallback                  |
+| Provides methods for fetching images and deleting images through callback interfaces.                                          |                |
+| Initializes the Firestore instance for interaction with the Firestore database.                                                |                                    |
+
+## ImageManagementActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of images fetched from the `ImageController`.                                                                  | ImageController                    |
+| Fetches the list of images and updates the UI by populating a `ListView` with image titles.                                   | ImageData                          |
+| Handles user interaction with the list of images by displaying options to remove an image.                                     |                |
+| Manages showing a dialog for confirming the removal of an image.                                                                |                        |
+| Removes a selected image from the database using the `ImageController` and refreshes the list of images.                       |                              |
+| Displays error messages when images fail to load or delete.                                                                    |                                    |
+| Initializes the activity, sets up the layout, and calls methods to load and display the images.                                |                                    |
+
+## AdminImageActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of images fetched from Firebase in a `ListView`.                                                               | FirebaseOrganizer                  |
+| Allows administrators to delete selected images by showing a confirmation dialog.                                             | ImageData                          |
+| Fetches and displays the image titles from Firebase, updating the list view.                                                  |               |
+| Handles errors and shows toast messages when unable to fetch or delete images.                                                 |                               |
+| Refreshes the image list after a successful image deletion.                                                                   |                        |
+| Initializes the layout and sets up the `ListView` for image management.                                                       |                                    |
+
+# Firebase
+
+## FirebaseAttendee | **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages user profiles, events, event registration, waiting lists, notifications, and event media.                            | FirebaseFirestore, FirebaseStorage, FirebaseMessaging |
+| Updates, fetches, and deletes user profiles and their associated data from Firebase.                                          | UserController               |
+| Manages user preferences such as notification settings and event participation (win/lose preferences).                       | User                                |
+| Retrieves event details, event lists, and updates event details in Firebase.                                                 | Event           |
+| Manages event invitations, waiting list additions, and event registrations.                                                 |      EventController         |
+| Manages notifications related to events and users, including sending draw and general notifications.                        | Notification  |
+| Uploads event media, including event posters and QR codes, to Firebase Storage.                                               |      NotificationController          |
+| Handles QR code scanning and adding users to event waiting lists.                                                           |            |
+| Handles errors and invokes callbacks for success or failure in operations such as user and event management.                |           |
+
+
+
+
+
+
+
+
+
