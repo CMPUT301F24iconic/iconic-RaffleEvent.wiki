@@ -39,7 +39,7 @@
 ### Part 4 Deliverables
 1. **[Feedback on Part 3](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Feeback-of-Part-3)**
 
-2. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram#uml-diagram-project-part-4)**
+2. **[UML Diagram](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/UML-Diagram-Part-4)**
 ---
 ## Notes
 - Updated Storyboard sequences and UI mockups were created using draw.io and can be found here: https://app.diagrams.net/#G1t7RzIW3cuXj60c0TE_wbFng7v7LtH8Mv#%7B%22pageId%22%3A%22ZQ3D8C8iw5FceapKMBue%22%7D
