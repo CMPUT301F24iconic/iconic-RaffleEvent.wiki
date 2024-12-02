@@ -119,6 +119,15 @@
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
 | Shows a dialog to display user details and provides options to cancel or delete the user.                                                                                                      | FirebaseAttendee                    |
 | Deletes a user from event lists (`waitingList`, `invitedList`, `registeredAttendees`) or globally if `event` is null.                                                                          | UserController                       |
-| Updates Firestore with changes to event lists after deleting a user.                                                                                                                              |                             |
+| Updates Firestore with changes to event lists after deleting a user.                                                                                                                              |       Event                      |
 | Executes a callback to refresh the UI after successful deletion.                                                                                                                                  |       |
 | Handles both event-specific and global deletion of users.                                                                                                                                         |                                     |
+
+## EventManagementActivity
+| **Responsibilities**                                                                                                                         | **Collaborators**                |
+|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| Displays a list of events available for management by the admin.                                                                                | EventController                  |
+| Allows the admin to view, manage, and remove events from the list.                                                                             | Event                           |
+| Loads the list of events from the `EventController` and sets up the list view for display.                                                      |          |
+| Displays an options dialog when an event is selected, offering the choice to remove the event.                                                   |                      |
+| Removes the selected event and refreshes the list upon successful removal.                                                                     |             |
