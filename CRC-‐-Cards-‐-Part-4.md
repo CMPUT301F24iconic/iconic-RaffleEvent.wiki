@@ -409,3 +409,16 @@
 | Binds the appropriate actions for the back button.                                                                            |                        |
 | Loads the list of facilities from the controller and updates the UI accordingly.                                              | |
 | Shows error messages in case of failures (e.g., when facilities cannot be loaded or deleted).                                 |                             |
+
+# Notification
+
+## Notification
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Stores information about a notification sent to a user.                                                                        |                                    |
+| Manages the notification's unique ID, user ID, event ID, message, and read status.                                            |                                    |
+| Provides getter and setter methods for notification properties (e.g., notificationId, userId, eventId, message, etc.).        |                                    |
+| Tracks whether the notification has been read.                                                                                |                                    |
+| Allows setting and getting the event title associated with the notification.                                                  |                                    |
+| Defines the notification type (e.g., lottery result, event update).                                                            |                                    |
+| Provides methods to manipulate notification properties such as read status, message, and type.                                |                                    |
