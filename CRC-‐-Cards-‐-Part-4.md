@@ -660,7 +660,15 @@
 | Responds to map initialization and ensures the map displays correctly once ready.                                               |       | 
 | Displays appropriate messages if event or entrant location data cannot be fetched.                                               |                                | 
 
-
+## AdminHubActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |  
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
+| Provides access to various administrative functionalities such as managing users, events, QR codes, and facilities.           | UserListActivity, EventListForAdminActivity, QRCodeGalleryActivity, FacilityListForAdminActivity, RoleSelectionActivity | 
+| Displays buttons for managing different aspects of the application (users, events, QR codes, facilities).                   |                                | 
+| Navigates to appropriate activities for managing users, events, QR codes, and facilities.                                    |                                | 
+| Allows navigation back to the role selection screen.                                                                          |             | 
+| Ensures that only authenticated users can access administrative functionalities (though password check is commented out).    |                                | 
+| Initializes UI elements and sets up listeners for the buttons in the admin hub.                                                |                                | 
 
 
 
