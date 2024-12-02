@@ -112,3 +112,6 @@ Parth Dadhania:
 Het Patal:
 
 Manh Duong Hoang:
+* Implemented "Save" button visibility depending on changes in Notification Settings page
+* Changed minor UI related problems from part 3 feedback
+* Updated backlogs, UML diagram, UI mockup and storyboards in wikis for part 4 deliverables
