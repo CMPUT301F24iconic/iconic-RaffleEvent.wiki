@@ -210,9 +210,9 @@
 | Updates the profile information of an existing user.                                                                          |    User                        |
 | Uploads the user's profile image to Firebase Storage.                                                                         | FirebaseStorage  |
 | Removes the user's profile image from Firebase Storage.                                                                       |   StorageReference |
-| Sets the notification preferences for a user (win/lose notifications).                                                        |                     |
+| Sets the notification preferences for a user (win/lose notifications).                                                        |     FusedLocationProviderClient                 |
 | Fetches user data from Firebase Firestore.                                                                                    |                          |
-| Retrieves the user's current location using FusedLocationProviderClient.                                                     | FusedLocationProviderClient        |
+| Retrieves the user's current location using FusedLocationProviderClient.                                                     |        |
 | Fetches the list of all users from Firebase Firestore.                                                                        |                          |
 | Deletes a user from Firebase Firestore.                                                                                       |                            |
 | Updates the user's data in Firestore.                                                                                         |                           |
