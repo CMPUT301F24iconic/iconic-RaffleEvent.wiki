@@ -88,3 +88,16 @@
 | Initializes and retrieves the UserController instance to manage user interactions, ensuring admin access to data and actions.                                                                     |      User                 |
 | Retrieves the unique user ID for the device to associate with actions or data updates for the admin user.                                                                                        |                                     |
 | Fetches organizer details to display who is hosting the event.                                                                                                                                  |                              |
+
+## EventListActivity
+| **Responsibilities**                                                                                                                                                                         | **Collaborators**                     |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| Displays a list of events available to the user and provides navigation to other sections such as QR scanner, profile, and notifications.                                                     | EventController                       |
+| Initializes views, controllers, and listeners necessary for user interactions.                                                                                                                | EventAdapter                          |
+| Loads the user's profile and fetches the list of events associated with the current user.                                                                                                      | UserController                        |
+| Fetches the list of events and updates the UI by notifying the event adapter to refresh.                                                                                                       | User                                 |
+| Sets up navigation and UI interactions, including handling event list item clicks and other user actions.                                                                                      | Event                                 |
+| Initializes necessary controllers, such as the EventController and UserController, to manage event and user data.                                                                              | UserControllerViewModel    |
+| Cleans up resources when the activity is destroyed.                                                                                                                                           |                                       |
+| Retrieves the unique user identifier for the device based on secure settings.                                                                                                                |                                       |
+| Retrieves and initializes the UserController to manage user-specific actions.                                                                                                                |                                       |
