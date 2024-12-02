@@ -20,3 +20,20 @@
 ![image](https://github.com/user-attachments/assets/948870cd-0227-4e0d-bdc3-bde0833d250e)
 ![image](https://github.com/user-attachments/assets/69311bec-b2b6-4cb5-a8ab-d8fcc282dc4b)
 
+## Application Screens
+![image](https://github.com/user-attachments/assets/9feebc34-ca72-45b5-ba8b-a3ddedaa2d66)
+![image](https://github.com/user-attachments/assets/b5c66991-aa7e-41c5-a4c3-ceb30403a730)
+![image](https://github.com/user-attachments/assets/58b2fb2d-9bad-4d9e-968d-e02dec619817)
+![image](https://github.com/user-attachments/assets/1c4a20f6-5dff-4546-a157-e0fe56e446e1)
+![image](https://github.com/user-attachments/assets/3f122c62-5fcd-4cbb-b45f-d5e83e9d581a)
+![image](https://github.com/user-attachments/assets/e3094c4e-e838-4064-a7f1-80833bc9913b)
+![image](https://github.com/user-attachments/assets/31558106-d83a-4086-ae52-0bb724fce355)
+![image](https://github.com/user-attachments/assets/5266a921-9c3e-4b4f-848e-48832785a2f1)
+![image](https://github.com/user-attachments/assets/f42d2011-d688-467b-819f-e0f0c4bf0672)
+![image](https://github.com/user-attachments/assets/c1a9bcb9-02a0-4678-a973-4f29f5c3e46d)
+![image](https://github.com/user-attachments/assets/654f2498-800d-4733-a18e-855ea7bd2358)
+![image](https://github.com/user-attachments/assets/8ffcfb32-6c77-4d86-b7f8-f2381eb43d0f)
+![image](https://github.com/user-attachments/assets/2b316278-f675-4805-8a37-a3416b63216b)
+![image](https://github.com/user-attachments/assets/0c09de87-8dcf-47e4-8f78-1b67a810e2f5)
+![image](https://github.com/user-attachments/assets/98a5a0d1-bc4d-4da3-addb-62198f0c878a)
+
