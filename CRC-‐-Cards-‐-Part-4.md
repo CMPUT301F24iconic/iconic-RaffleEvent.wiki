@@ -313,7 +313,15 @@
 | Handles errors during the loading of profiles and shows an error message if needed.                                           |                               |
 | Provides navigation back to previous screens once the user finishes managing profiles.                                        |                                    |
 
-
+## RoleSelectionActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays options for the user to select between different roles (e.g., Entrant/Organizer or Admin).                          | EventListActivity, AdminHubActivity|
+| Navigates the user to the appropriate activity based on their role selection.                                                | Intent, RoleSelectionActivity      |
+| Sets up the layout and assigns actions to the role selection buttons.                                                         |             |
+| Handles the role selection events for both Entrant/Organizer and Admin roles.                                                |                                    |
+| Launches the corresponding activity when a role is selected (e.g., EventListActivity for Entrant/Organizer or AdminHubActivity for Admin). |                                    |
+| Initializes the UI and listens for role selection events when the activity is created.                                       |                                    |
 
 
 
