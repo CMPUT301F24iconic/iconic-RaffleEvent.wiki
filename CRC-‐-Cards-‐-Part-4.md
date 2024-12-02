@@ -20,7 +20,7 @@
 | Handles operations related to QR codes, including validation, extraction of event IDs, and uploading                         | User        |
 | Uploads media related to events, such as posters and QR codes                                                                |     Event    |
 | Sends notifications about event-related updates, such as draw results                                                        | Notification           |
-| Facilitates user actions like joining/leaving waiting lists, accepting/declining invitations, and fetching user-associated events |                  |
-| Provides callback interfaces to handle asynchronous operations and error responses                                           | Various `Callback` interfaces |
+| Facilitates user actions like joining/leaving waiting lists, accepting/declining invitations, and fetching user-associated events |        Various `Callback` interfaces          |
+| Provides callback interfaces to handle asynchronous operations and error responses                                           |  |
 
 
