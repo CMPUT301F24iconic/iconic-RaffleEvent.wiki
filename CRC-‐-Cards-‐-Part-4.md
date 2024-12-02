@@ -113,3 +113,12 @@
 | Initializes necessary controllers such as EventController and UserController.                                                                                                                 |                               |
 | Retrieves the unique user identifier based on the device's secure settings.                                                                                                                   |                                       |
 | Cleans up resources when the activity is destroyed.                                                                                                                                           |                                       |
+
+## EventListUtils
+| **Responsibilities**                                                                                                                                                                             | **Collaborators**                   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
+| Shows a dialog to display user details and provides options to cancel or delete the user.                                                                                                      | FirebaseAttendee                    |
+| Deletes a user from event lists (`waitingList`, `invitedList`, `registeredAttendees`) or globally if `event` is null.                                                                          | UserController                       |
+| Updates Firestore with changes to event lists after deleting a user.                                                                                                                              |                             |
+| Executes a callback to refresh the UI after successful deletion.                                                                                                                                  |       |
+| Handles both event-specific and global deletion of users.                                                                                                                                         |                                     |
