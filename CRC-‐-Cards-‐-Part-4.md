@@ -459,8 +459,8 @@
 | Displays and manages user notification preferences (win, lose, enable notifications).                                          | UserController              |
 | Initializes views (switches, buttons) and sets up listeners for user interactions.                                             | UserControllerViewModel           |
 | Saves and updates the user's notification settings when the save button is clicked.                                           |      User        |
-| Loads and displays the user's current notification preferences.                                                               |                   |
-| Handles user interactions with notification switches and navigation buttons.                                                   | NotificationsActivity, EventListActivity, QRScannerActivity, ProfileActivity |
+| Loads and displays the user's current notification preferences.                                                               |        NotificationsActivity, EventListActivity, QRScannerActivity, ProfileActivity           |
+| Handles user interactions with notification switches and navigation buttons.                                                   |  |
 | Ensures that the save button is visible when changes to notification preferences are made.                                    |                                |
 | Manages navigation to other activities such as `NotificationsActivity`.                                                        |                                  |
 | Checks for notification permission (POST_NOTIFICATIONS) when enabling notifications.                                          |        |
