@@ -258,3 +258,14 @@
 | Refreshes the user list by clearing and reloading the data.                                                                   |                       |
 | Manages user profile image dialog, including displaying and deleting the profile image.                                       |            |
 | Navigates to appropriate activities based on button clicks.                                                                  |                                    |
+
+## AdminProfileActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of user profiles for administrators to manage.                                                                | FirebaseOrganizer             |
+| Fetches and displays user profiles from Firebase using `FirebaseOrganizer`.                                                    | User                 |
+| Allows administrators to delete user profiles through a confirmation dialog.                                                  |            |
+| Initializes and sets up a ListView to display user profiles.                                                                  |                |
+| Handles user profile item clicks and shows a confirmation dialog for profile deletion.                                        |                   |
+| Manages refreshing the user profile list after a successful profile deletion.                                                 |                   |
+| Provides error handling and shows toast messages for loading and deletion errors.                                             |                               |
