@@ -140,3 +140,13 @@
 | Generates a new QR code for the event and updates the event's details.                                                                          |            Bitmap | 
 | Shares the event QR code via various sharing methods, mainly through email.                                                                    |              |
 | Manages the visibility and actions for buttons based on event and QR code availability.                                                        |                 |
+
+## ManageEventActivity
+| **Responsibilities**                                                                                                              | **Collaborators**                  |
+|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages various lists associated with an event (e.g., waiting list, attendee list, cancelled attendee list, final attendee list).   | EventController     |
+| Fetches and updates event details, including organizer information, and updates the UI accordingly.                               | Event                       |
+| Navigates to different activity screens for viewing or managing event lists.                                                      |      User                       |
+| Initializes and manages the layout, links UI elements, and handles button clicks for navigation.                                  | QRScannerActivity   |
+| Handles footer navigation logic, enabling users to go back to the event list or other sections.                                   | EventListActivity  |
+| Coordinates data loading and UI updates after fetching event and organizer details.                                              | ProfileActivity                      |  | UserController|
