@@ -150,3 +150,14 @@
 | Initializes and manages the layout, links UI elements, and handles button clicks for navigation.                                  | QRScannerActivity   |
 | Handles footer navigation logic, enabling users to go back to the event list or other sections.                                   | EventListActivity  |
 | Coordinates data loading and UI updates after fetching event and organizer details.                                              | ProfileActivity                      |
+
+## ConfirmedListActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of users who have confirmed their attendance for an event.                                                     | FirebaseAttendee     |
+| Fetches event details and confirmed attendee list from Firebase and updates the UI.                                           | Event |
+| Handles user clicks to show user details or profile images.                                                                   | EventListUtils        |
+| Manages navigation for showing user details and profile images.                                                               |          User       |
+| Initializes the RecyclerView to display the list of confirmed users, using an adapter.                                        |  UserAdapter          |
+| Provides functionality to refresh the confirmed list and reload data when required.                                           |    AvatarGenerator           |
+| Displays user profile images in a zoomed dialog when clicked.                                                                  |      |
