@@ -86,7 +86,7 @@ User Stories Completed:
 **TA Feedback: Publish updated feedback on UI from part 2 and keep working on user stories.**
 
 # Week 4, 5 and 6 (November 10th to December 1st)
-Zhiyuan:
+## Zhiyuan:
 * Changed profile in a view to increase user comfort and record-keeping.
 * Added the callback parameter in the updateProfile method of UserController to save the profile information successfully.
 * Added logic to hide/show "Remove Photo" button based on whether the user has a profile photo.
@@ -105,9 +105,9 @@ Zhiyuan:
 * Added new test cases to existing UI tests which will further increase the quality and reliability of the application.
 * Focus on testing key user flows and interactions. Code comments This time, more Javadoc classes for code documentation were generated within the View folder.
 
-Aiden Teal:
+## Aiden Teal:
 
-Parth Dadhania:
+## Parth Dadhania:
 ### UI updates:
 * Major UI fixes across the app. Added back button and functionality in the navbar on every page.
 * UI enhancements for manage event page for organizers.
@@ -125,7 +125,7 @@ Parth Dadhania:
 * Updated delete facility and associated events (posters + QRCodes) functionality for admin.
 * Minor fixes in logic and backend in the admin functionality.
 
-Het Patel:
+## Het Patel:
 ### Manage entrants side of things for organizers:
 * Added and fixed backend/UI for waiting list, invited list, confirmed list and cancelled list.
 * Added functionality so that organizer can delete any entrant if they wish by clicking on the user name from the lists.
@@ -146,7 +146,7 @@ Het Patel:
 * Minor UI fixes all over the app.
 * Added app logo.
 
-Manh Duong Hoang:
+## Manh Duong Hoang:
 * Implemented "Save" button visibility depending on changes in Notification Settings page
 * Changed minor UI related problems from part 3 feedback
 * Updated backlogs, UML diagram, UI mockup and storyboards in wikis for part 4 deliverables
