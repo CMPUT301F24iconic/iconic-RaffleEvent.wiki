@@ -646,6 +646,24 @@
 | Displays toast messages for errors or important information.                                                                  |                            | 
 | Cleans up resources when the activity is destroyed.                                                                            |                                |
 
+## MapActivity | **Responsibilities**                                                                                                         | **Collaborators**                  | 
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------| 
+| Displays a map showing the locations of entrants for a specific event.                                                          | EventController                    | 
+| Initializes the map and retrieves event details such as event ID and title.                                                     |     GoogleMap              | 
+| Handles user navigation through a navigation drawer and footer buttons for various app activities.                              | EventListActivity, QRScannerActivity, ProfileActivity | 
+| Manages the geolocation status and updates the UI accordingly if geolocation is disabled for the event.                         |     EventMapCallback                           | 
+| Adds markers for entrant locations on the map for the specified event.                                                           | GeoPoint | 
+| Fetches event and entrant data and adds location markers to the map.                                                             |     SupportMapFragment               | 
+| Handles the map’s visibility and displays placeholder text if no entrants are available.                                         |    MarkerOptions                            | 
+| Navigates the user to other activities such as home, profile, or QR scanner.                                                    |                                | 
+| Responds to map initialization and ensures the map displays correctly once ready.                                               |       | 
+| Displays appropriate messages if event or entrant location data cannot be fetched.                                               |                                | 
+
+
+
+
+
+
 
 
 
