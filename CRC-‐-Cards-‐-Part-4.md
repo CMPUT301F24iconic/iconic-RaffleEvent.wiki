@@ -623,7 +623,8 @@
 | Handles QR code scanning and adding users to event waiting lists.                                                           |            |
 | Handles errors and invokes callbacks for success or failure in operations such as user and event management.                |           |
 
-## FirebaseOrganizer | **Responsibilities**                                                                                                         | **Collaborators**                  |
+## FirebaseOrganizer
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
 |-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | Manages Firebase database operations for creating, deleting, and fetching data related to users, facilities, events, images, and QR codes. | FirebaseFirestore                  |
 | Handles CRUD operations for facilities, events, users, QR codes, and images in the Firestore database.                    | Facility  |
