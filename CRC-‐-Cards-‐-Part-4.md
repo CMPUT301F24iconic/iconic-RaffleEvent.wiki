@@ -300,7 +300,18 @@
 | Retrieves the user's unique ID for use in profile management.                                                                  |                    |
 | Cleans up any resources when the activity is destroyed.                                                                       |                                    |
 
-
+## ProfileManagementActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Manages a list of user profiles, allowing for the removal of selected profiles.                                                | UserController                     |
+| Loads the list of user profiles by fetching data from the UserController and displays it in a ListView.                      | User              |
+| Displays a dialog for each profile with options to either remove or cancel the removal of the profile.                        |                        |
+| Handles the removal of a user profile by calling the UserController to delete the profile from the database.                 |                     |
+| Displays a toast message when a profile is successfully removed or if there’s an error.                                       |                            |
+| Initializes the layout, UserController, and the ListView when the activity is created.                                        |           |
+| Updates the ListView with the latest user profile data after a profile is removed.                                            |                       |
+| Handles errors during the loading of profiles and shows an error message if needed.                                           |                               |
+| Provides navigation back to previous screens once the user finishes managing profiles.                                        |                                    |
 
 
 
