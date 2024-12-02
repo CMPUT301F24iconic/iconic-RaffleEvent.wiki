@@ -16,9 +16,9 @@
 | **Responsibilities**                                                                                                          | **Collaborators**         |
 |------------------------------------------------------------------------------------------------------------------------------|---------------------------|
 | Fetches, updates, and deletes event details                                                                                  | FirebaseAttendee        |
-| Manages waiting lists: adding/removing users, setting limits, and validating constraints                                      | User                |
-| Handles operations related to QR codes, including validation, extraction of event IDs, and uploading                         | Event        |
-| Uploads media related to events, such as posters and QR codes                                                                | FirebaseStorage        |
+| Manages waiting lists: adding/removing users, setting limits, and validating constraints                                      | FirebaseStorage                |
+| Handles operations related to QR codes, including validation, extraction of event IDs, and uploading                         | User        |
+| Uploads media related to events, such as posters and QR codes                                                                |     Event    |
 | Sends notifications about event-related updates, such as draw results                                                        | Notification           |
 | Facilitates user actions like joining/leaving waiting lists, accepting/declining invitations, and fetching user-associated events |                  |
 | Provides callback interfaces to handle asynchronous operations and error responses                                           | Various `Callback` interfaces |
