@@ -32,3 +32,20 @@
 | Manages the creation and display of a confirmation dialog when attempting to delete an event.                                                                                      | AlertDialog |
 | Notifies the user of successful or failed actions (fetching or deleting events) via Toast messages.                                                                                | Toast |
 | Fetches the updated list of events after a deletion operation.                                                                                                                  |                           |
+
+## CreateEventActivity
+| **Responsibilities**                                                                                                                                                        | **Collaborators**                |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| Initializes the UI components for creating a new event, including event details, date/time pickers, and poster upload functionality.                                           | UserController|
+| Handles user input validation for the event creation form, ensuring all required fields are filled in correctly.                                                              | EventController |
+| Manages the event poster upload, including image selection and preview.                                                                                                       | EventListActivity |
+| Saves the event to the database after validation and image upload.                                                                                                            | FacilityController |
+| Handles the navigation between different activities (home, profile, QR scanning) and provides a back button to return to the previous screen.                                 | UserControllerViewModel|
+| Sets up the date and time pickers for selecting the event start and end times.                                                                                                 | User |
+| Checks whether an event exists and loads existing event details if editing an event.                                                                                          | Event |
+| Prefills the form with existing event data when editing an event.                                                                                                             | Facility |
+| Displays a preview of the event poster before saving the event.                                                                                                               |  |
+| Handles uploading the event poster to a server and saves the event information in the database.                                                                               |  |
+| Validates the user input fields and shows error messages if necessary.                                                                                                       |  |
+| Generates a QR code for the event and uploads it to the database after saving the event details.                                                                              |  |
+| Provides navigation and event saving actions through buttons such as "Save Event" and "Upload Poster".                                                                      |  |
