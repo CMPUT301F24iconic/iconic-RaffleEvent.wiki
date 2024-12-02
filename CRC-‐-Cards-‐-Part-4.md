@@ -131,3 +131,12 @@
 | Loads the list of events from the `EventController` and sets up the list view for display.                                                      |          |
 | Displays an options dialog when an event is selected, offering the choice to remove the event.                                                   |                      |
 | Removes the selected event and refreshes the list upon successful removal.                                                                     |             |
+
+## EventQRViewActivity
+| **Responsibilities**                                                                                                                         | **Collaborators**                |
+|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| Displays the QR code for an event, allowing users to generate a new QR code or share the existing one.                                         | EventController           |
+| Fetches event details and updates the UI with event information, including QR code availability.                                                |                     |    Event  
+| Generates a new QR code for the event and updates the event's details.                                                                          |            |Bitmap 
+| Shares the event QR code via various sharing methods, mainly through email.                                                                    |              |
+| Manages the visibility and actions for buttons based on event and QR code availability.                                                        |                 |
