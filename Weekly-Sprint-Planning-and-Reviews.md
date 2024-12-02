@@ -202,3 +202,6 @@ US 02.07.03 As an organizer I want to send a notification to all cancelled entra
 * Implemented "Save" button visibility depending on changes in Notification Settings page
 * Changed minor UI related problems from part 3 feedback
 * Updated backlogs, UML diagram, UI mockup and storyboards in wikis for part 4 deliverables
+
+## Completed User Stories:
+All
