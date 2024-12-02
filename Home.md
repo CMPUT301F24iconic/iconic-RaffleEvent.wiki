@@ -45,6 +45,8 @@
 4. **[UI Mockup and Storyboard - Part 4](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Updated-Storyboards-And-UI-(Part-4-UI-Mockups))**
 
 5. **[Weekly Sprint Planning and Reviews](https://github.com/CMPUT301F24iconic/iconic-RaffleEvent/wiki/Weekly-Sprint-Planning-and-Reviews)**
+
+6. **[Javadocs](https://cmput301f24iconic.github.io/index.html)**
 ---
 ## Notes
 
