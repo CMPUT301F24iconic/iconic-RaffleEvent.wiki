@@ -396,3 +396,16 @@
 | Provides an interface for handling item clicks on facility list items.                                                         |                 |
 | Creates and binds view holders for facility items in the RecyclerView.                                                         |                 |
 | Sets the item click listener for facilities.                                                                                   |                 |
+
+## FacilityListForAdminActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a list of facilities for the admin to manage.                                                                       | FacilityAdapter    |
+| Fetches and updates the list of facilities in the RecyclerView.                                                               | FacilityController                 |
+| Initializes and sets up the RecyclerView and its adapter.                                                                     | FacilityAdapter   |
+| Handles user interactions with the footer buttons (home, QR, profile).                                                        | EventListActivity, QRScannerActivity, ProfileActivity |
+| Handles item clicks on facility list and displays facility details in a dialog.                                                | FacilityDetailsDialog     |
+| Deletes a facility and refreshes the list after successful deletion.                                                           |    Facility      |
+| Binds the appropriate actions for the back button.                                                                            |                        |
+| Loads the list of facilities from the controller and updates the UI accordingly.                                              | |
+| Shows error messages in case of failures (e.g., when facilities cannot be loaded or deleted).                                 |                             |
