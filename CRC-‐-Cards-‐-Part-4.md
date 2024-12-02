@@ -170,4 +170,18 @@
 | Manages fetching and displaying the declined list of users in a RecyclerView.                                                  |     User      |
 | Initializes the RecyclerView to display the list of declined users, using an adapter.                                         | UserAdapter          |
 | Handles errors and shows toast messages when unable to fetch user data.                                                       |                               |
-| Loads event details and stores the event object in the activity for reference.                                                | Event                              |
+| Loads event details and stores the event object in the activity for reference.                                                |                             |
+
+## WaitingListActivity
+| **Responsibilities**                                                                                                         | **Collaborators**                  |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| Displays a waiting list of users for a specified event.                                                                      | FirebaseAttendee    |
+| Allows the organizer to randomly select attendees based on event capacity.                                                    | Event     |
+| Fetches and displays the waiting list of users in a RecyclerView.                                                             | User      |
+| Manages setting waiting list limits and sampling attendees.                                                                  | EventController          |
+| Handles event and user details fetching and updates the UI.                                                                   | UserAdapter          |
+| Initializes and manages buttons for sampling attendees, setting waitlist limits, and sending notifications.                  | NotificationUtils   |
+| Handles user profile image display through a dialog.                                                                         | AvatarGenerator     |
+| Sends notifications to selected and non-selected users.                                                                      | Notification  |
+| Updates event-related lists in Firestore based on user selections.                                                           | Firestore          |
+| Handles errors and displays toast messages when user data fails to load.                                                      |                               |
